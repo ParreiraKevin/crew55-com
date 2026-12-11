@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estúdio Crew55 — da ideia ao vídeo pronto, no PC ou no celular | R$ 59</title>
+<meta name="description" content="Sua equipe de IA agora cabe no bolso: faça vídeos no PC ou no celular, com roteiro, voz, imagens e legendas. Estúdio Crew55 por R$ 59, pagamento único.">
+<meta property="og:title" content="Estúdio Crew55 — sua equipe de IA, sempre online">
+<meta property="og:description" content="No PC ou no celular, você dá a ideia e o Estúdio Crew55 entrega o vídeo pronto. R$ 59, pagamento único.">
+<meta property="og:image" content="logo.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 118 118'%3E%3Crect x='8' y='14' width='96' height='96' rx='30' fill='%2315171C' stroke='%238A94A6' stroke-width='10'/%3E%3Crect x='37' y='45' width='12' height='32' rx='6' fill='%23EEF1F5'/%3E%3Crect x='63' y='45' width='12' height='32' rx='6' fill='%23EEF1F5'/%3E%3Ccircle cx='98' cy='20' r='14' fill='%23FFB547'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15171C;--ink2:#1C1F26;--line:#2A2E37;--steel:#8A94A6;--paper:#EEF1F5;--amb:#FFB547;--amb2:#FFC977;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--paper);font:400 17px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif;line-height:1.05;letter-spacing:-.02em}
+h2{font-size:clamp(30px,4.6vw,52px);font-weight:800;max-width:18ch}
+h3{font-size:20px;font-weight:600;letter-spacing:-.01em}
+p{max-width:62ch}
+.wrap{width:min(1140px,100% - 40px);margin-inline:auto}
+section{padding:96px 0}
+.muted{color:var(--steel)}
+:focus-visible{outline:3px solid var(--amb);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font:700 18px/1 Figtree,sans-serif;text-decoration:none;border-radius:999px;padding:20px 30px;border:0;cursor:pointer;transition:transform .15s,background .15s}
+.btn-buy{background:var(--amb);color:var(--ink)}
+.btn-buy:hover{background:var(--amb2);transform:translateY(-1px)}
+.btn-buy small{font-weight:500;font-size:15px;opacity:.8}
+.btn-ghost{background:transparent;color:var(--paper);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--steel)}
+.intl{display:inline-block;margin-top:14px;font-size:15px;color:var(--steel);background:none;border:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px;font-family:inherit}
+.intl:hover{color:var(--paper)}
+
+/* topo */
+header{position:sticky;top:0;z-index:20;background:rgba(21,23,28,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 24px/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.04em}
+.logo b{color:var(--amb)}
+.nav{display:flex;gap:26px;align-items:center;font-size:15px}
+.nav a{text-decoration:none;color:var(--steel)}
+.nav a:hover{color:var(--paper)}
+.nav .btn{padding:12px 20px;font-size:15px;color:var(--ink)}
+@media (max-width:820px){.nav a:not(.btn){display:none}}
+
+/* hero */
+.hero{padding:64px 0 88px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
+.status{display:inline-flex;align-items:center;gap:10px;font-size:15px;color:var(--steel);margin-bottom:22px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--amb);box-shadow:0 0 0 0 rgba(255,181,71,.6);animation:pulse 2.4s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 12px rgba(255,181,71,0)}100%{box-shadow:0 0 0 0 rgba(255,181,71,0)}}
+.hero h1{font-size:clamp(44px,7vw,88px);font-weight:800;letter-spacing:-.035em}
+.hero h1 span{display:block;color:var(--steel)}
+.hero .sub{font-size:20px;margin:26px 0 34px;color:#C9CED8}
+.hero-cta{display:flex;flex-direction:column;align-items:flex-start}
+.micro{margin-top:16px;font-size:15px;color:var(--steel)}
+.phone{position:relative;justify-self:center;width:min(340px,100%);aspect-ratio:9/16;border-radius:34px;padding:10px;background:#0E1014;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(0,0,0,.8),0 0 0 6px #1A1D23}
+.phone video{width:100%;height:100%;object-fit:cover;border-radius:26px}
+.phone .tag{position:absolute;left:24px;bottom:24px;background:rgba(21,23,28,.85);font-size:13px;padding:7px 12px;border-radius:999px;color:var(--paper)}
+.sound{position:absolute;right:22px;top:22px;background:rgba(21,23,28,.85);color:var(--paper);border:0;border-radius:999px;padding:8px 14px;font:600 13px Figtree,sans-serif;cursor:pointer}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}.phone{width:min(300px,80%)}}
+
+/* prova */
+.proof{background:#111318;border-block:1px solid var(--line)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap;margin-bottom:44px}
+.head p{color:var(--steel)}
+.reel{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.clip{display:block;width:100%;background:none;border:0;padding:0;text-align:left;color:inherit;cursor:pointer;font:inherit}
+.clip .frame{display:block;position:relative;aspect-ratio:9/16;border-radius:var(--r);overflow:hidden;background:#000;border:1px solid var(--line)}
+.clip video{width:100%;height:100%;object-fit:cover}
+.clip .play{position:absolute;inset:auto auto 12px 12px;width:44px;height:44px;border-radius:50%;background:var(--amb);display:grid;place-items:center;transition:opacity .2s}
+.clip.on .play{opacity:0}
+.clip h3{margin-top:14px;font-size:17px}
+.clip p{font-size:15px;color:var(--steel);margin-top:4px}
+@media (max-width:980px){.reel{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:62%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.clip{scroll-snap-align:start}}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px;border-top:1px solid var(--line)}
+.step{padding:32px 28px 0 0}
+.step + .step{padding-left:28px;border-left:1px solid var(--line)}
+.step .n{font:800 56px/1 "Bricolage Grotesque",sans-serif;color:var(--amb);margin-bottom:18px}
+.step p{color:#C9CED8;margin-top:8px}
+@media (max-width:820px){.steps{grid-template-columns:1fr}.step + .step{padding-left:0;border-left:0;border-top:1px solid var(--line)}.step{padding:28px 0}}
+
+/* recursos */
+.feat{display:grid;grid-template-columns:repeat(2,1fr);gap:0 56px;margin-top:48px}
+.feat div{padding:24px 0;border-top:1px solid var(--line)}
+.feat p{color:#C9CED8;margin-top:6px;font-size:16px}
+.feat .key h3{color:var(--amb)}
+.score{display:inline-flex;align-items:center;gap:8px;font:800 16px "Bricolage Grotesque",sans-serif;margin-top:10px}
+.score s{color:var(--steel);text-decoration-thickness:2px}
+.score b{color:var(--amb);font-size:22px}
+@media (max-width:820px){.feat{grid-template-columns:1fr}}
+
+/* criativos */
+.shots{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+.shots img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r);border:1px solid var(--line)}
+@media (max-width:820px){.shots{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory}.shots img{scroll-snap-align:start}}
+
+/* quem */
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:44px}
+.who article{background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:30px}
+.who p{color:#C9CED8;margin-top:10px;font-size:16px}
+@media (max-width:900px){.who{grid-template-columns:1fr}}
+
+/* comparação */
+table{width:100%;border-collapse:collapse;margin-top:40px;font-size:16px}
+th,td{text-align:left;padding:16px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+thead th{font:600 15px Figtree,sans-serif;color:var(--steel)}
+thead th:last-child{color:var(--amb)}
+td:first-child{font-weight:700}
+td:nth-child(2){color:var(--steel)}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:last-child td:last-child{color:var(--amb);font-weight:700}
+@media (max-width:640px){table,thead,tbody,tr,td,th{display:block}thead{display:none}tr{padding:14px 0;border-bottom:1px solid var(--line)}td{border:0;padding:3px 0}td:nth-child(2)::before{content:"Na mão: "}td:nth-child(3)::before{content:"Com o Estúdio: ";color:var(--steel);font-weight:400}}
+
+/* oferta */
+.offer{background:linear-gradient(180deg,#111318,var(--ink))}
+.offer-box{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:var(--ink2);border:1px solid var(--line);border-radius:28px;padding:56px}
+.price{font:800 clamp(72px,10vw,120px)/1 "Bricolage Grotesque",sans-serif;letter-spacing:-.05em;margin:18px 0 6px}
+.price sup{font-size:.35em;vertical-align:.95em;margin-right:6px;color:var(--steel)}
+.once{font-size:18px;color:var(--amb);font-weight:700;margin-bottom:28px}
+.list{list-style:none;display:grid;gap:12px}
+.list li{display:flex;gap:12px;align-items:flex-start}
+.list li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:6px;background:var(--amb) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%2315171C' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/16px no-repeat}
+.addon{margin-top:22px;font-size:15px;color:var(--steel);border-top:1px solid var(--line);padding-top:18px}
+.addon a{color:var(--paper)}
+@media (max-width:900px){.offer-box{grid-template-columns:1fr;padding:32px 24px;gap:32px}}
+
+/* requisitos */
+.req{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.req p{color:#C9CED8;margin-top:12px}
+@media (max-width:820px){.req{grid-template-columns:1fr;gap:20px}}
+
+/* faq */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:22px 40px 22px 0;font:600 19px "Bricolage Grotesque",sans-serif;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:18px;font-size:26px;color:var(--amb);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 22px;color:#C9CED8}
+
+/* suporte */
+.support{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.after{list-style:none;counter-reset:a;display:grid;gap:16px;margin-top:8px}
+.after li{counter-increment:a;display:flex;gap:14px;color:#C9CED8}
+.after li::before{content:counter(a);flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--amb);color:var(--amb);display:grid;place-items:center;font-weight:700;font-size:14px}
+.contact{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+@media (max-width:820px){.support{grid-template-columns:1fr;gap:28px}}
+
+/* final */
+.final{text-align:center;padding:120px 0}
+.final h2{margin:0 auto 18px;max-width:16ch}
+.final p{margin:0 auto 34px;color:#C9CED8}
+.combos{margin-top:34px;font-size:14px;color:var(--steel)}
+.combos a{color:var(--steel)}
+
+footer{border-top:1px solid var(--line);padding:48px 0 110px;font-size:14px;color:var(--steel)}
+footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+footer h4{color:var(--paper);font:600 15px Figtree,sans-serif;margin-bottom:8px}
+footer p{font-size:14px}
+footer .base{margin-top:32px;padding-top:20px;border-top:1px solid var(--line)}
+@media (max-width:820px){footer .cols{grid-template-columns:1fr}}
+
+/* barra fixa no celular */
+.dock{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none;align-items:center;justify-content:space-between;gap:12px;background:rgba(28,31,38,.96);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 22px;transform:translateY(140%);transition:transform .3s}
+.dock.show{transform:none}
+.dock strong{font-size:16px}
+.dock .btn{padding:14px 22px;font-size:16px}
+@media (max-width:820px){.dock{display:flex}}
+
+/* cookies */
+.cookie{position:fixed;left:16px;bottom:16px;z-index:40;max-width:420px;background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:18px;font-size:14px;color:#C9CED8;display:none}
+.cookie.show{display:block}
+@media (max-width:820px){.cookie{left:12px;right:12px;bottom:84px;max-width:none}}
+.reel{align-items:start}
+.cookie div{display:flex;gap:10px;margin-top:12px}
+.cookie button{flex:1;padding:11px;border-radius:999px;font:700 14px Figtree,sans-serif;cursor:pointer;border:1.5px solid var(--line);background:none;color:var(--paper)}
+.cookie button.ok{background:var(--amb);color:var(--ink);border-color:var(--amb)}
+
+/* v4: PC + celular */
+.devices{display:flex;gap:16px;justify-content:center;align-items:flex-start}
+.devices .phone{width:calc(50% - 8px);max-width:270px;justify-self:auto}
+.devices .phone + .phone{margin-top:56px}
+.lab{position:absolute;left:22px;top:22px;z-index:2;background:rgba(255,181,71,.96);color:var(--ink);font:700 12px Figtree,sans-serif;padding:5px 11px;border-radius:999px}
+.devices .sound{top:auto;bottom:22px;right:22px}
+.pill{position:absolute;left:10px;top:10px;z-index:2;background:rgba(21,23,28,.9);color:var(--paper);font:600 12px Figtree,sans-serif;padding:5px 10px;border-radius:999px}
+.pill.cel{background:var(--amb);color:var(--ink)}
+.reel{grid-template-columns:repeat(6,1fr);gap:14px}
+@media (max-width:1100px){.reel{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:46%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px}.clip{scroll-snap-align:start}}
+@media (max-width:640px){.reel{grid-auto-columns:62%}}
+.mob{background:linear-gradient(180deg,var(--ink),#111318);border-bottom:1px solid var(--line)}
+.mob-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.mob .phone{width:min(330px,100%)}
+.mob .phone video{background:#000}
+.mob h2{max-width:14ch}
+.mob .lead{font-size:20px;color:#C9CED8;margin:20px 0 34px}
+.msteps{list-style:none;counter-reset:m;display:grid;gap:18px;margin-bottom:34px}
+.msteps li{counter-increment:m;display:grid;grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.msteps li::before{content:counter(m);width:44px;height:44px;border-radius:14px;background:var(--amb);color:var(--ink);display:grid;place-items:center;font:800 22px "Bricolage Grotesque",sans-serif}
+.msteps b{display:block;font:600 19px "Bricolage Grotesque",sans-serif}
+.msteps span{color:#C9CED8;font-size:16px}
+.note{border-left:3px solid var(--line);padding:4px 0 4px 18px;color:var(--steel);font-size:15px;margin-bottom:30px;max-width:56ch}
+.note b{color:var(--paper)}
+@media (max-width:900px){.mob-grid{grid-template-columns:1fr;gap:40px}.mob .phone{margin-inline:auto;width:min(300px,80%)}}
+.where td:nth-child(2){color:var(--paper)}
+.where tbody tr:last-child td:last-child{color:var(--steel);font-weight:400}
+.yes{color:var(--amb);font-weight:700}
+.no{color:var(--steel)}
+@media (max-width:640px){.where td:nth-child(2)::before{content:"PC";display:block;color:var(--steel);font-weight:400;font-size:13px}.where td:nth-child(3)::before{content:"Celular";display:block;color:var(--steel);font-weight:400;font-size:13px}.where tr{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px}.where td:first-child{grid-column:1/-1}}
+.who{grid-template-columns:repeat(2,1fr)}
+.who .new{border-color:var(--amb)}
+@media (max-width:900px){.who{grid-template-columns:1fr}}
+.req2{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:8px}
+.req2 article{background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.req2 p{margin-top:8px;font-size:16px}
+@media (max-width:820px){.req2{grid-template-columns:1fr}}
+
+/* v5: idiomas, grade do celular, bandeiras */
+html:not([lang="pt-BR"]) .intl{display:none!important}
+.langs{display:flex;gap:6px;align-items:center}
+.langs button{background:none;border:1px solid transparent;border-radius:8px;padding:5px;cursor:pointer;line-height:0;opacity:.6}
+.langs button[aria-pressed="true"]{opacity:1;border-color:var(--amb)}
+.langs button:hover{opacity:1}
+.langs svg{width:26px;height:18px;border-radius:3px;display:block}
+.idio{padding-top:0}
+.idio-box{background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:40px;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.idio-box p{margin-top:14px;color:#C9CED8}
+.flags{display:flex;flex-wrap:wrap;gap:12px}
+.flags span{display:flex;align-items:center;gap:10px;background:var(--ink);border:1px solid var(--line);border-radius:14px;padding:12px 16px;font:600 17px "Bricolage Grotesque",sans-serif}
+.flags span.soon{color:var(--steel);border-style:dashed}
+.flags svg{width:30px;height:21px;border-radius:3px}
+@media (max-width:820px){.idio-box{grid-template-columns:1fr;padding:26px}.langs button{padding:3px}.langs svg{width:22px;height:15px}.langs{gap:2px}}
+.mgrid{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:56px}
+.mgrid li{background:var(--ink2);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.mgrid b{display:block;font:600 18px "Bricolage Grotesque",sans-serif;margin-bottom:4px}
+.mgrid span{color:#C9CED8;font-size:15px}
+@media (max-width:900px){.mgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.mgrid{grid-template-columns:1fr}}
+.vita{display:inline-block;margin-top:18px;background:rgba(255,181,71,.12);border:1px solid var(--amb);color:var(--amb);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}
+html:not([lang="pt-BR"]) .br-only{display:none!important}
+.nav .btn{white-space:nowrap}
+@media (max-width:820px){.nav{gap:10px}.nav .btn{padding:10px 14px;font-size:14px}.logo span{font-size:20px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="wrap bar">
+  <a href="#inicio" class="logo" aria-label="Crew55, início">
+    <svg width="32" height="32" viewBox="0 0 118 118" aria-hidden="true"><rect x="8" y="14" width="96" height="96" rx="30" fill="none" stroke="#8A94A6" stroke-width="10"/><rect x="37" y="45" width="12" height="32" rx="6" fill="#EEF1F5"/><rect x="63" y="45" width="12" height="32" rx="6" fill="#EEF1F5"/><circle cx="98" cy="20" r="18" fill="#15171C"/><circle cx="98" cy="20" r="13" fill="#FFB547"/></svg>
+    <span>crew<b>55</b></span>
+  </a>
+  <nav class="nav" aria-label="Seções">
+    <a href="#prova">Vídeos</a>
+    <a href="#celular">No celular</a>
+    <a href="#recursos">O que faz</a>
+    <a href="#oferta">Preço</a>
+    <a href="#duvidas">Dúvidas</a>
+    <a href="#suporte">Suporte</a>
+    <div class="langs" role="group" aria-label="Idioma">
+      <button type="button" data-lang="pt" aria-pressed="true" aria-label="Português"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#009C3B"/><path d="M15 2.5 27 10.5 15 18.5 3 10.5z" fill="#FFDF00"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/></svg></button>
+      <button type="button" data-lang="en" aria-pressed="false" aria-label="English"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#fff"/><g fill="#B22234"><rect width="30" height="1.6"/><rect y="3.2" width="30" height="1.6"/><rect y="6.4" width="30" height="1.6"/><rect y="9.6" width="30" height="1.6"/><rect y="12.8" width="30" height="1.6"/><rect y="16" width="30" height="1.6"/><rect y="19.2" width="30" height="1.8"/></g><rect width="13" height="11.2" fill="#3C3B6E"/></svg></button>
+      <button type="button" data-lang="es" aria-pressed="false" aria-label="Español"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#AA151B"/><rect y="5.25" width="30" height="10.5" fill="#F1BF00"/></svg></button>
+    </div>
+    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app</a>
+  </nav>
+</div>
+</header>
+
+<main id="inicio">
+
+<section class="hero">
+<div class="wrap hero-grid">
+  <div>
+    <p class="status"><span class="dot" aria-hidden="true"></span>Estúdio Crew55 · no PC e no celular</p>
+    <h1>Da ideia ao vídeo pronto. <span>No PC ou no celular.</span></h1>
+    <p class="sub">Sua equipe de IA agora cabe no bolso. No PC, ela escreve o roteiro, narra, cria as imagens e coloca legendas, trilha e miniatura. No celular, o app monta o vídeo no próprio aparelho, com imagens em movimento, voz e legendas, em vários idiomas. Sem editar. Sem aparecer.</p>
+    <div class="hero-cta">
+      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app <small>R$ 59, pagamento único</small></a>
+      <p class="micro">PC e celular Android na mesma compra, com suporte vitalício. Os vídeos desta página foram feitos pelo Estúdio Crew55.</p>
+    </div>
+  </div>
+  <div class="devices">
+    <div class="phone">
+      <span class="lab">No PC</span>
+      <video id="heroVid" src="estudio-crew55-tudo-o-que-ele-faz.mp4" poster="estudio-crew55-tudo-o-que-ele-faz.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo feito no PC pelo Estúdio Crew55"></video>
+      <button class="sound" id="heroSound" type="button">Ativar som</button>
+    </div>
+    <div class="phone">
+      <span class="lab">No celular</span>
+      <video src="no-celular.mp4" poster="no-celular.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo feito no celular pelo Estúdio Crew55"></video>
+      <span class="tag">Feito com IA</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="proof" id="prova">
+<div class="wrap">
+  <div class="head">
+    <h2>Veja ele trabalhando</h2>
+    <p>Seis vídeos reais, feitos pelo próprio app. Toque para assistir com som.</p>
+  </div>
+  <div class="reel">
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill cel">Feito no celular</span><video src="no-celular.mp4" poster="no-celular.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Feito no celular</h3><p>Muralha da China, 40 s, ilustrado e com legendas. Sem PC.</p></button>
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill">Feito no PC</span><video src="da-ideia-ao-video-pronto.mp4" poster="da-ideia-ao-video-pronto.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Da ideia ao vídeo pronto</h3><p>Uma frase entra. Um vídeo completo sai.</p></button>
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill">Feito no PC</span><video src="estudio-crew55-sua-equipe-de-ia.mp4" poster="estudio-crew55-sua-equipe-de-ia.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Sua equipe de IA</h3><p>Roteirista, narrador, ilustrador, editor e revisor.</p></button>
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill">Feito no PC</span><video src="estudio-crew55-tudo-o-que-ele-faz.mp4" poster="estudio-crew55-tudo-o-que-ele-faz.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Tudo o que ele faz</h3><p>Histórias, séries, backing tracks, sons e PDFs.</p></button>
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill">Feito no PC</span><video src="seu-canal-no-piloto-automatico.mp4" poster="seu-canal-no-piloto-automatico.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Seu canal no piloto automático</h3><p>Pauta, pesquisa, produção e agendamento.</p></button>
+    <button class="clip" type="button" data-proof-video><span class="frame"><span class="pill">Feito no PC</span><video src="um-estudio-inteiro-no-seu-pc.mp4" poster="um-estudio-inteiro-no-seu-pc.jpg" playsinline preload="none"></video><span class="play" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16"><path d="M4 2.5v11l9-5.5z" fill="#15171C"/></svg></span></span><h3>Um estúdio inteiro no seu PC</h3><p>Roda na sua máquina. No PC, seus arquivos ficam com você.</p></button>
+  </div>
+</div>
+</section>
+
+<section class="idio" id="idiomas">
+<div class="wrap">
+  <div class="idio-box">
+    <div>
+      <h2>Vídeos em vários idiomas</h2>
+      <p>Já produzimos em português, inglês e espanhol, no PC e no celular. E vamos adicionando novos idiomas, para você publicar para públicos de vários países com o mesmo estúdio.</p>
+    </div>
+    <div class="flags">
+      <span><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#009C3B"/><path d="M15 2.5 27 10.5 15 18.5 3 10.5z" fill="#FFDF00"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/></svg>Português</span><span><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#fff"/><g fill="#B22234"><rect width="30" height="1.6"/><rect y="3.2" width="30" height="1.6"/><rect y="6.4" width="30" height="1.6"/><rect y="9.6" width="30" height="1.6"/><rect y="12.8" width="30" height="1.6"/><rect y="16" width="30" height="1.6"/><rect y="19.2" width="30" height="1.8"/></g><rect width="13" height="11.2" fill="#3C3B6E"/></svg>English</span><span><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#AA151B"/><rect y="5.25" width="30" height="10.5" fill="#F1BF00"/></svg>Español</span><span class="soon">Mais idiomas em breve</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="mob" id="celular">
+<div class="wrap mob-grid">
+  <div class="phone">
+    <video src="no-celular.mp4" poster="no-celular.jpg" controls playsinline preload="none" aria-label="Vídeo de 40 s feito pelo Estúdio direto no celular"></video>
+    <span class="tag">Feito no celular · 40 s</span>
+  </div>
+  <div>
+    <h2>No celular também</h2>
+    <p class="lead">Antes, quem não tinha PC bom, ou não tinha PC, ficava de fora. Agora o celular também entra. Abra o Estúdio no navegador do celular, instale na tela inicial e use como um app.</p>
+    <ol class="msteps">
+      <li><div><b>Ideia</b><span>Escreva sobre o que quer falar. O app escreve as cenas, ou você cola o roteiro de uma IA de sua escolha, como Gemini ou ChatGPT.</span></div></li>
+      <li><div><b>Cenas</b><span>As imagens aparecem cena por cena, em estilo fotorrealista. Gere no próprio celular com IA local, sem custo por vídeo, ou use o Gemini com a sua chave.</span></div></li>
+      <li><div><b>Vídeo</b><span>O app monta tudo no aparelho: imagens com movimento de câmera, voz e legendas, em 30, 45 ou 60 s. Leva alguns minutos.</span></div></li>
+    </ol>
+    <p class="note"><b>E o PC?</b> O celular é o jeito mais simples de começar. O PC continua sendo a fábrica completa: 24+ estilos visuais, gestor de qualidade, os 4 formatos e o Escritório 3D. Quem tem os dois usa os dois.</p>
+    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app <small>Celular Android</small></a>
+  </div>
+</div>
+  <div class="wrap">
+    <h3 style="font-size:28px;margin-top:64px">O que dá para fazer pelo celular</h3>
+    <ul class="mgrid">
+      <li><b>Vídeos de 30, 45 ou 60 s</b><span>Da ideia ao vídeo pronto, com voz e legendas.</span></li>
+      <li><b>Vários idiomas</b><span>Vídeos em português, inglês e espanhol.</span></li>
+      <li><b>Backing tracks</b><span>Vídeos de guitarra para estudar e postar.</span></li>
+      <li><b>Sons relaxantes</b><span>Vídeos de ruídos e relaxamento para o seu canal.</span></li>
+      <li><b>Piloto automático</b><span>O app produz seguindo a sua pauta.</span></li>
+      <li><b>Aprovar</b><span>Revise cada vídeo antes de postar.</span></li>
+      <li><b>Agenda</b><span>Organize o que sai e quando.</span></li>
+      <li><b>Vídeos prontos</b><span>Tudo o que você produziu, guardado no aparelho. Salve, compartilhe e use o texto de postagem.</span></li>
+      <li><b>PDFs</b><span>Materiais e infoprodutos em PDF, direto do celular.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="como">
+<div class="wrap">
+  <h2>Três passos. Só isso.</h2>
+  <div class="steps">
+    <div class="step"><div class="n">1</div><h3>Dê a ideia</h3><p>Digite ou cole seu roteiro. No PC, escolha estilo e formato. No celular, escolha a duração: 30, 45 ou 60 s.</p></div>
+    <div class="step"><div class="n">2</div><h3>A equipe de IA trabalha</h3><p>No PC: roteiro, narração, imagens, legendas, trilha e miniatura. No celular: cenas, imagens com movimento de câmera, voz e legendas.</p></div>
+    <div class="step"><div class="n">3</div><h3>Salve e poste</h3><p>Vertical para TikTok, Reels e Shorts. No celular, o vídeo já fica salvo no aparelho, com o texto de postagem pronto.</p></div>
+  </div>
+</div>
+</section>
+
+<section id="recursos" style="padding-top:0">
+<div class="wrap">
+  <h2>Um estúdio completo, onde você estiver</h2>
+  <table class="where">
+    <thead><tr><th scope="col">Recurso</th><th scope="col">No PC</th><th scope="col">No celular</th></tr></thead>
+    <tbody>
+      <tr><td>Vídeo da ideia ao pronto</td><td class="yes">Sim</td><td class="yes">Sim, de 30, 45 ou 60 s</td></tr>
+      <tr><td>Roteiro escrito pelo app ou colado por você</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Voz e legendas</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Imagens com movimento de câmera</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>IA local, sem custo por vídeo</td><td class="yes">Sim</td><td class="yes">Sim, no modo grátis</td></tr>
+      <tr><td>Gemini com a sua chave</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Salvar, compartilhar e texto para postar</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Vídeos em português, inglês e espanhol</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Backing tracks e sons relaxantes</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Piloto automático, aprovar e agenda</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>Vídeos prontos e PDFs com criativos</td><td class="yes">Sim</td><td class="yes">Sim</td></tr>
+      <tr><td>24+ estilos visuais</td><td class="yes">Sim</td><td class="no">1 estilo: fotorrealista</td></tr>
+      <tr><td>Gestor de qualidade, nota de 0 a 100 (83 → 95)</td><td class="yes">Sim</td><td class="no">Só no PC</td></tr>
+      <tr><td>4 formatos: história, série, tira, série-jogo</td><td class="yes">Sim</td><td class="no">Só no PC</td></tr>
+      <tr><td>Bônus: Escritório 3D</td><td class="yes">Sim</td><td class="no">Só no PC</td></tr>
+    </tbody>
+  </table>
+  <div class="shots" style="margin-top:56px">
+    <img src="criativo-2026-11-25-estudio-crew55-tudo-o-que-ele-faz.jpg" alt="Criativo feito pelo Estúdio Crew55: nenhum humano editou este vídeo" loading="lazy" width="1080" height="1350">
+    <img src="criativo-2026-11-25-estudio-crew55-tudo-o-que-ele-faz-2.jpg" alt="Segundo criativo de anúncio gerado pelo Estúdio Crew55" loading="lazy" width="1080" height="1350">
+    <img src="criativo-2026-11-25-estudio-crew55-tudo-o-que-ele-faz-3.jpg" alt="Terceiro criativo de anúncio gerado pelo Estúdio Crew55" loading="lazy" width="1080" height="1350">
+  </div>
+  <p class="muted" style="margin-top:14px;font-size:15px">No PC, cada vídeo já sai com criativos de anúncio como estes, prontos para postar ou impulsionar.</p>
+</div>
+</section>
+
+<section id="para-quem" style="padding-top:0">
+<div class="wrap">
+  <h2>Para quem é</h2>
+  <div class="who">
+    <article class="new"><h3>Quem só tem celular</h3><p>Sem PC? Abra o Estúdio no navegador, instale na tela inicial e faça vídeos de até 60 s no próprio aparelho. Uma saída simples para começar hoje.</p></article>
+    <article><h3>Quem quer começar um canal</h3><p>Sem saber editar e sem aparecer. A ideia vira vídeo pronto para postar com frequência.</p></article>
+    <article><h3>Quem já tem canal e quer produzir mais</h3><p>Mais vídeos sem mais horas. Use seu roteiro, padronize a qualidade com o gestor no PC e esqueça o custo por crédito.</p></article>
+    <article><h3>Músicos, agências e social media</h3><p>Backing tracks para estudar e postar, volume para vários clientes e PDFs com criativos para vender infoprodutos.</p></article>
+  </div>
+</div>
+</section>
+
+<section id="compare" style="padding-top:0">
+<div class="wrap">
+  <h2>Na mão ou com o Estúdio Crew55</h2>
+  <table>
+    <thead><tr><th scope="col">Tarefa</th><th scope="col">Na mão</th><th scope="col">Com o Estúdio Crew55</th></tr></thead>
+    <tbody>
+      <tr><td>Roteiro</td><td>Horas pesquisando e escrevendo</td><td>O app escreve as cenas, ou você cola o seu</td></tr>
+      <tr><td>Narração</td><td>Gravar, regravar, limpar o áudio</td><td>Voz pronta no vídeo</td></tr>
+      <tr><td>Imagens</td><td>Banco de imagens ou ilustrador pago</td><td>Uma imagem por cena</td></tr>
+      <tr><td>Edição e legendas</td><td>Horas no editor, muitas vezes só no computador</td><td>Movimento de câmera e legendas, no PC ou no celular</td></tr>
+      <tr><td>Onde fazer</td><td>PC com programa pesado</td><td>PC ou celular</td></tr>
+      <tr><td>Revisão</td><td>Assistir tudo procurando erro</td><td>Gestor de qualidade com nota de 0 a 100, no PC</td></tr>
+      <tr><td>Custo</td><td>Editor, créditos e assinaturas</td><td>R$ 59, uma vez</td></tr>
+    </tbody>
+  </table>
+</div>
+</section>
+
+<section class="offer" id="oferta">
+<div class="wrap">
+  <div class="offer-box">
+    <div>
+      <h2>PC e celular. Tudo isso por R$&nbsp;59. Uma vez.</h2>
+      <p class="was br-only" style="font-size:22px;color:var(--steel);margin-top:14px">De <s>R$&nbsp;99</s> por</p>
+      <p class="price" style="margin-top:4px"><sup>R$</sup>59</p>
+      <p class="once">Pagamento único. Sem mensalidade. PC e celular Android na mesma compra.</p>
+      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app agora</a><br>
+      <button class="intl" type="button" data-checkout data-paddle="pri_01m84qps8cxbsrbvxnj6zt0mm9">Fora do Brasil? Pague US$ 15</button>
+    </div>
+    <div>
+      <ul class="list">
+        <li>Estúdio Crew55 no PC (Windows): vídeos, 24+ estilos, formatos e gestor de qualidade</li>
+        <li>Estúdio Crew55 no celular: Ideia, Cenas e Vídeo em 30, 45 ou 60 s</li>
+        <li>Piloto automático</li>
+        <li>Backing tracks</li>
+        <li>Sons relaxantes</li>
+        <li>Infoprodutos em PDF com Reels e criativos</li>
+        <li>Bônus: Escritório 3D</li>
+        <li>Vídeos em português, inglês e espanhol, com mais idiomas a caminho</li>
+        <li>Instalação com passo a passo guiado</li>
+        <li>Suporte vitalício e vídeo-aulas</li>
+      </ul>
+      <p class="addon br-only">Quer que os vídeos postem sozinhos? O <a data-checkout href="https://pay.kiwify.com.br/81JZdS7">Postador</a> (R$ 29) publica no Instagram e no TikTok pelo seu celular.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<section id="requisitos">
+<div class="wrap">
+  <h2>Precisa de um PC ou celular potente? Não.</h2>
+  <div class="req2" style="margin-top:36px">
+    <article><h3>PC</h3><p>Recomendado: Windows 10 ou 11 e placa de vídeo NVIDIA. Em PCs mais simples ele roda também, só demora um pouco mais.</p></article>
+    <article><h3>Celular</h3><p>Recomendado: Android com Snapdragon 8 Gen 1 ou mais novo e 8 GB de RAM, como o Galaxy S22. Em celulares mais simples ele roda também, só demora um pouco mais.</p></article>
+  </div>
+  <p style="margin-top:22px;color:#C9CED8">A ideia é que todo mundo possa ter o seu estúdio. Quanto mais potente o aparelho, mais rápido fica.</p>
+</div>
+</section>
+
+<section id="duvidas" style="padding-top:0">
+<div class="wrap">
+  <h2>Dúvidas comuns</h2>
+  <div class="faq">
+    <details><summary>Funciona no celular?</summary><p>Funciona. O Estúdio abre no navegador do celular e pode ser instalado na tela inicial como app. Você segue três passos, Ideia, Cenas e Vídeo, e o app monta o vídeo no próprio aparelho, com 30, 45 ou 60 s.</p></details>
+    <details><summary>Funciona no iPhone?</summary><p>Ainda não confirmamos o uso no iPhone, então preferimos não prometer. Por enquanto, só Android. Quer saber antes de comprar? Escreva para crew55012@gmail.com.</p></details>
+    <details><summary>Preciso de um PC ou celular potente?</summary><p>Não. Recomendamos um aparelho mais novo para ficar rápido, mas o Estúdio roda também em PCs e celulares mais simples, só demora um pouco mais.</p></details>
+    <details><summary>Até quando tenho suporte?</summary><p>O suporte é vitalício. Enquanto você usar o Estúdio Crew55, tem uma equipe à disposição, por e-mail e pelo Instagram. Você nunca fica na mão.</p></details>
+    <details><summary>Em quais idiomas posso criar vídeos?</summary><p>Hoje em português, inglês e espanhol. Vamos adicionando novos idiomas para você publicar para públicos de vários países.</p></details>
+    <details><summary>Preciso de PC?</summary><p>Não para começar. Um celular Android já cria vídeos de até 60 s. O PC (Windows) entra se você quiser a versão completa, com mais estilos e o gestor de qualidade.</p></details>
+    <details><summary>É mensal?</summary><p>Não. São R$ 59 em pagamento único, para PC e celular.</p></details>
+    <details><summary>Preciso saber editar vídeo?</summary><p>Não. Você dá a ideia ou cola o roteiro e o app faz o resto.</p></details>
+    <details><summary>Vou gastar com IA a cada vídeo?</summary><p>Com as IAs locais, não há custo por vídeo, no PC e no celular (modo grátis). Se preferir o Gemini, você usa a sua chave e paga direto ao provedor.</p></details>
+    <details><summary>Os vídeos ficam com cara de IA malfeita?</summary><p>No PC, o gestor de qualidade dá nota de 0 a 100, aponta defeitos e corrige antes de entregar. No celular, o estilo é fotorrealista. Veja os exemplos reais nesta página, incluindo um feito no celular. A geração leva alguns minutos.</p></details>
+    <details><summary>Posso usar meu próprio roteiro?</summary><p>Pode, no PC e no celular. No celular, você pode colar o roteiro de uma IA de sua escolha, como Gemini ou ChatGPT.</p></details>
+    <details><summary>É difícil de instalar?</summary><p>No PC, a instalação tem passo a passo guiado e vídeo-aulas. No celular, é só abrir no navegador e instalar na tela inicial. Se travar, o suporte ajuda.</p></details>
+    <details><summary>Vou ganhar dinheiro com isso?</summary><p>O Estúdio Crew55 é uma ferramenta de produção: ele economiza seu tempo. O resultado de um canal depende do conteúdo, da frequência e das regras de cada plataforma.</p></details>
+  </div>
+</div>
+</section>
+
+<section id="suporte" style="padding-top:0">
+<div class="wrap support">
+  <div>
+    <h2>Suporte vitalício. Você nunca fica na mão.</h2>
+    <span class="vita">Suporte para sempre, sem custo extra</span>
+    <p class="muted" style="margin-top:16px">Quem compra tem suporte pelo tempo em que usar o Estúdio. Fale com a gente pelo e-mail ou pelo direct do Instagram. Respondemos em até 1 dia útil, de segunda a sexta. Dúvida sobre o celular ou sobre qual versão usar? Pode perguntar.</p>
+    <div class="contact">
+      <a class="btn btn-ghost" href="mailto:crew55012@gmail.com">crew55012@gmail.com</a>
+      <a class="btn btn-ghost" href="https://instagram.com/crew55.io" target="_blank" rel="noopener">@crew55.io</a>
+    </div>
+  </div>
+  <div>
+    <h3 style="margin-bottom:16px">Depois da compra</h3>
+    <ol class="after">
+      <li>O pagamento é processado pela Kiwify.</li>
+      <li>Você recebe um e-mail com o link de download e a sua chave de licença.</li>
+      <li>A instalação é guiada, passo a passo. Travou? Mande um print para o suporte.</li>
+      <li>A licença do PC ativa 1 computador. Trocou de PC ou formatou? O suporte transfere.</li>
+    </ol>
+    <p class="muted" style="margin-top:16px;font-size:15px">Não recebeu o e-mail? Confira o spam e escreva para nós com o e-mail usado na compra.</p>
+  </div>
+</div>
+</section>
+
+<section class="final">
+<div class="wrap">
+  <h2>Sua ideia merece virar vídeo hoje, no PC ou no celular</h2>
+  <p>Uma equipe de IA no seu PC e no seu celular. Roteiro, voz, imagens, legendas e muito mais. R$ 59, uma vez.</p>
+  <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Quero o Estúdio Crew55</a>
+  <p class="combos br-only">Quer mais? <a data-checkout href="https://pay.kiwify.com.br/ZNgHqbb">Combo Criador, Estúdio + Postador: R$ 74</a> · <a data-checkout href="https://pay.kiwify.com.br/UsDoo2G">Combo Completo: R$ 97</a></p>
+</div>
+</section>
+
+</main>
+
+<footer>
+<div class="wrap">
+  <div class="cols">
+    <div><h4>Crew55</h4><p>Estúdio Crew55 é vendido por [NOME DO VENDEDOR], [CPF/CNPJ]. Pagamento processado pela Kiwify. Contato: crew55012@gmail.com · Instagram @crew55.io.</p></div>
+    <div><h4>Privacidade</h4><p>Coletamos só o necessário para vender, entregar e dar suporte. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.</p></div>
+    <div><h4>Termos</h4><p>O suporte é vitalício e vale enquanto o Estúdio Crew55 existir. Licença pessoal para 1 computador com Windows; troca de PC pelo suporte. O uso no celular segue as regras da sua compra. É proibido revender ou compartilhar a chave. Você é responsável pelo conteúdo que cria e por marcá-lo como gerado por IA quando a plataforma exigir. IAs online opcionais são cobradas pelos provedores. Você pode desistir da compra em até 7 dias (direito de arrependimento, art. 49 do CDC). Não há promessa de resultados, ganhos ou alcance.</p></div>
+  </div>
+  <p class="base">© 2026 Crew55 · [CPF/CNPJ] · crew55012@gmail.com</p>
+</div>
+</footer>
+
+<div class="dock" id="dock"><strong>Estúdio Crew55 · R$ 59</strong><a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app</a></div>
+
+<div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies">
+  Usamos cookies e pixels de Meta e Google para medir nossos anúncios. Você aceita?
+  <div><button type="button" id="ckNo">Recusar</button><button type="button" class="ok" id="ckOk">Aceitar</button></div>
+</div>
+
+<script src="https://cdn.paddle.com/paddle/v2/paddle.js"></script>
+<script>
+/* consentimento + Meta Pixel (só carrega após aceitar) */
+(function(){
+  var KEY='crew55_consent', box=document.getElementById('cookie');
+  function get(){try{return localStorage.getItem(KEY)}catch(e){return null}}
+  function set(v){try{localStorage.setItem(KEY,v)}catch(e){}}
+  function loadPixel(){
+    if(window.fbq) return;
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init','2423349841807862');fbq('track','PageView');
+    fbq('track','ViewContent',{content_name:'Estudio Crew55',value:59,currency:'BRL'});
+  }
+  var c=get();
+  if(c==='yes') loadPixel(); else if(c!=='no') box.classList.add('show');
+  document.getElementById('ckOk').onclick=function(){set('yes');box.classList.remove('show');loadPixel()};
+  document.getElementById('ckNo').onclick=function(){set('no');box.classList.remove('show')};
+})();
+
+/* Paddle (internacional) */
+(function(){
+  try{ if(window.Paddle){ Paddle.Initialize({token:'live_1939a07021fd70b6eb6bfdc6e8a'}); } }catch(e){}
+  document.querySelectorAll('[data-paddle]').forEach(function(b){
+    b.addEventListener('click',function(){
+      try{ Paddle.Checkout.open({items:[{priceId:b.getAttribute('data-paddle'),quantity:1}]}); }
+      catch(e){ location.href='mailto:crew55012@gmail.com?subject=International%20purchase%20-%20Estudio%20Crew55'; }
+    });
+  });
+})();
+
+/* vídeos: som do hero e prova tocando um por vez */
+(function(){
+  var hv=document.getElementById('heroVid'), hs=document.getElementById('heroSound');
+  hs.onclick=function(){hv.muted=!hv.muted;hv.currentTime=hv.muted?hv.currentTime:0;hv.play();hs.textContent=window.__t(hv.muted?'Ativar som':'Silenciar')};
+  var clips=document.querySelectorAll('.clip');
+  clips.forEach(function(c){
+    var v=c.querySelector('video');
+    c.addEventListener('click',function(){
+      if(!v.paused){v.pause();c.classList.remove('on');return}
+      clips.forEach(function(o){var ov=o.querySelector('video');if(ov!==v){ov.pause();o.classList.remove('on')}});
+      hv.muted=true;hs.textContent=window.__t('Ativar som');
+      v.muted=false;v.play();c.classList.add('on');
+    });
+    v.addEventListener('ended',function(){c.classList.remove('on')});
+  });
+})();
+
+/* barra de compra no celular */
+(function(){
+  var d=document.getElementById('dock'), o=document.getElementById('oferta');
+  window.addEventListener('scroll',function(){
+    var r=o.getBoundingClientRect(), inOffer=r.top<innerHeight&&r.bottom>0;
+    d.classList.toggle('show',scrollY>innerHeight*.8&&!inOffer);
+  },{passive:true});
+})();
+</script>
+<script>
+/* idiomas PT / EN / ES (PT é o original; os textos são trocados pelo dicionário) */
+(function(){
+  var D={"Vídeos": {"en": "Videos", "es": "Vídeos"}, "No celular": {"en": "On mobile", "es": "En el celular"}, "O que faz": {"en": "What it does", "es": "Qué hace"}, "Preço": {"en": "Price", "es": "Precio"}, "Dúvidas": {"en": "FAQ", "es": "Preguntas"}, "Suporte": {"en": "Support", "es": "Soporte"}, "Peça seu app": {"en": "Get your app", "es": "Pide tu app"}, "Estúdio Crew55 · no PC e no celular": {"en": "Estúdio Crew55 · on PC and mobile", "es": "Estúdio Crew55 · en PC y en celular"}, "Da ideia ao vídeo pronto.": {"en": "From idea to finished video.", "es": "De la idea al video listo."}, "No PC ou no celular.": {"en": "On PC or on your phone.", "es": "En PC o en tu celular."}, "Sua equipe de IA agora cabe no bolso. No PC, ela escreve o roteiro, narra, cria as imagens e coloca legendas, trilha e miniatura. No celular, o app monta o vídeo no próprio aparelho, com imagens em movimento, voz e legendas, em vários idiomas. Sem editar. Sem aparecer.": {"en": "Your AI team now fits in your pocket. On PC, it writes the script, narrates, creates the images and adds captions, music and a thumbnail. On your phone, the app builds the video on the device itself, with moving images, voice and captions, in several languages. No editing. No being on camera.", "es": "Tu equipo de IA ahora cabe en el bolsillo. En la PC, escribe el guion, narra, crea las imágenes y agrega subtítulos, música y miniatura. En el celular, la app arma el video en el propio aparato, con imágenes en movimiento, voz y subtítulos, en varios idiomas. Sin editar. Sin aparecer."}, "R$ 59, pagamento único": {"en": "US$15, one-time payment", "es": "US$15, pago único"}, "PC e celular Android na mesma compra, com suporte vitalício. Os vídeos desta página foram feitos pelo Estúdio Crew55.": {"en": "PC and Android phone in the same purchase, with lifetime support. The videos on this page were made by Estúdio Crew55.", "es": "PC y celular Android en la misma compra, con soporte de por vida. Los videos de esta página fueron hechos por Estúdio Crew55."}, "No PC": {"en": "On PC", "es": "En PC"}, "Ativar som": {"en": "Turn sound on", "es": "Activar sonido"}, "Feito com IA": {"en": "Made with AI", "es": "Hecho con IA"}, "Veja ele trabalhando": {"en": "See it at work", "es": "Míralo trabajando"}, "Seis vídeos reais, feitos pelo próprio app. Toque para assistir com som.": {"en": "Six real videos, made by the app itself. Tap to watch with sound.", "es": "Seis videos reales, hechos por la propia app. Toca para ver con sonido."}, "Feito no celular": {"en": "Made on a phone", "es": "Hecho en el celular"}, "Muralha da China, 40 s, ilustrado e com legendas. Sem PC.": {"en": "Great Wall of China, 40 s, illustrated with captions. No PC.", "es": "Gran Muralla China, 40 s, ilustrado y con subtítulos. Sin PC."}, "Feito no PC": {"en": "Made on PC", "es": "Hecho en PC"}, "Da ideia ao vídeo pronto": {"en": "From idea to finished video", "es": "De la idea al video listo"}, "Uma frase entra. Um vídeo completo sai.": {"en": "One sentence goes in. A full video comes out.", "es": "Entra una frase. Sale un video completo."}, "Sua equipe de IA": {"en": "Your AI team", "es": "Tu equipo de IA"}, "Roteirista, narrador, ilustrador, editor e revisor.": {"en": "Scriptwriter, narrator, illustrator, editor and reviewer.", "es": "Guionista, narrador, ilustrador, editor y revisor."}, "Tudo o que ele faz": {"en": "Everything it does", "es": "Todo lo que hace"}, "Histórias, séries, backing tracks, sons e PDFs.": {"en": "Stories, series, backing tracks, sounds and PDFs.", "es": "Historias, series, backing tracks, sonidos y PDFs."}, "Seu canal no piloto automático": {"en": "Your channel on autopilot", "es": "Tu canal en piloto automático"}, "Pauta, pesquisa, produção e agendamento.": {"en": "Topics, research, production and scheduling.", "es": "Temas, investigación, producción y programación."}, "Um estúdio inteiro no seu PC": {"en": "A whole studio on your PC", "es": "Un estudio completo en tu PC"}, "Roda na sua máquina. No PC, seus arquivos ficam com você.": {"en": "Runs on your machine. On PC, your files stay with you.", "es": "Funciona en tu máquina. En la PC, tus archivos se quedan contigo."}, "Vídeos em vários idiomas": {"en": "Videos in several languages", "es": "Videos en varios idiomas"}, "Já produzimos em português, inglês e espanhol, no PC e no celular. E vamos adicionando novos idiomas, para você publicar para públicos de vários países com o mesmo estúdio.": {"en": "We already produce in Portuguese, English and Spanish, on PC and on mobile. And we keep adding new languages, so you can publish to audiences in many countries with the same studio.", "es": "Ya producimos en portugués, inglés y español, en PC y en celular. Y seguimos agregando nuevos idiomas, para que publiques para audiencias de varios países con el mismo estudio."}, "Mais idiomas em breve": {"en": "More languages soon", "es": "Más idiomas pronto"}, "Feito no celular · 40 s": {"en": "Made on a phone · 40 s", "es": "Hecho en el celular · 40 s"}, "No celular também": {"en": "On mobile too", "es": "También en el celular"}, "Antes, quem não tinha PC bom, ou não tinha PC, ficava de fora. Agora o celular também entra. Abra o Estúdio no navegador do celular, instale na tela inicial e use como um app.": {"en": "Before, people without a good PC, or without a PC, were left out. Now the phone comes in too. Open the Studio in your phone's browser, install it on your home screen and use it like an app.", "es": "Antes, quien no tenía una buena PC, o no tenía PC, se quedaba afuera. Ahora el celular también entra. Abre el Estudio en el navegador del celular, instálalo en la pantalla de inicio y úsalo como una app."}, "Ideia": {"en": "Idea", "es": "Idea"}, "Escreva sobre o que quer falar. O app escreve as cenas, ou você cola o roteiro de uma IA de sua escolha, como Gemini ou ChatGPT.": {"en": "Write what you want to talk about. The app writes the scenes, or you paste a script from an AI of your choice, like Gemini or ChatGPT.", "es": "Escribe de qué quieres hablar. La app escribe las escenas, o pegas el guion de una IA de tu elección, como Gemini o ChatGPT."}, "Cenas": {"en": "Scenes", "es": "Escenas"}, "As imagens aparecem cena por cena, em estilo fotorrealista. Gere no próprio celular com IA local, sem custo por vídeo, ou use o Gemini com a sua chave.": {"en": "Images appear scene by scene, in a photorealistic style. Generate them on the phone itself with local AI, at no cost per video, or use Gemini with your own key.", "es": "Las imágenes aparecen escena por escena, en estilo fotorrealista. Genéralas en el propio celular con IA local, sin costo por video, o usa Gemini con tu propia clave."}, "Vídeo": {"en": "Video", "es": "Video"}, "O app monta tudo no aparelho: imagens com movimento de câmera, voz e legendas, em 30, 45 ou 60 s. Leva alguns minutos.": {"en": "The app builds everything on the device: images with camera movement, voice and captions, in 30, 45 or 60 s. It takes a few minutes.", "es": "La app arma todo en el aparato: imágenes con movimiento de cámara, voz y subtítulos, en 30, 45 o 60 s. Tarda unos minutos."}, "E o PC?": {"en": "And the PC?", "es": "¿Y la PC?"}, "O celular é o jeito mais simples de começar. O PC continua sendo a fábrica completa: 24+ estilos visuais, gestor de qualidade, os 4 formatos e o Escritório 3D. Quem tem os dois usa os dois.": {"en": "The phone is the simplest way to start. The PC is still the full factory: 24+ visual styles, quality manager, the 4 formats and the 3D Office. If you have both, you use both.", "es": "El celular es la forma más simple de empezar. La PC sigue siendo la fábrica completa: más de 24 estilos visuales, gestor de calidad, los 4 formatos y la Oficina 3D. Quien tiene los dos, usa los dos."}, "Celular Android": {"en": "Android phone", "es": "Celular Android"}, "O que dá para fazer pelo celular": {"en": "What you can do on your phone", "es": "Qué puedes hacer desde el celular"}, "Vídeos de 30, 45 ou 60 s": {"en": "30, 45 or 60 s videos", "es": "Videos de 30, 45 o 60 s"}, "Da ideia ao vídeo pronto, com voz e legendas.": {"en": "From idea to finished video, with voice and captions.", "es": "De la idea al video listo, con voz y subtítulos."}, "Vários idiomas": {"en": "Several languages", "es": "Varios idiomas"}, "Vídeos em português, inglês e espanhol.": {"en": "Videos in Portuguese, English and Spanish.", "es": "Videos en portugués, inglés y español."}, "Backing tracks": {"en": "Backing tracks", "es": "Backing tracks"}, "Vídeos de guitarra para estudar e postar.": {"en": "Guitar videos to practice with and post.", "es": "Videos de guitarra para estudiar y publicar."}, "Sons relaxantes": {"en": "Relaxing sounds", "es": "Sonidos relajantes"}, "Vídeos de ruídos e relaxamento para o seu canal.": {"en": "Noise and relaxation videos for your channel.", "es": "Videos de ruidos y relajación para tu canal."}, "Piloto automático": {"en": "Autopilot", "es": "Piloto automático"}, "O app produz seguindo a sua pauta.": {"en": "The app produces following your topic list.", "es": "La app produce siguiendo tu lista de temas."}, "Aprovar": {"en": "Approve", "es": "Aprobar"}, "Revise cada vídeo antes de postar.": {"en": "Review each video before posting.", "es": "Revisa cada video antes de publicar."}, "Agenda": {"en": "Schedule", "es": "Agenda"}, "Organize o que sai e quando.": {"en": "Organize what goes out and when.", "es": "Organiza qué sale y cuándo."}, "Vídeos prontos": {"en": "Finished videos", "es": "Videos listos"}, "Tudo o que você produziu, guardado no aparelho. Salve, compartilhe e use o texto de postagem.": {"en": "Everything you produced, saved on the device. Save, share and use the ready-made post text.", "es": "Todo lo que produjiste, guardado en el aparato. Guarda, comparte y usa el texto de publicación."}, "PDFs": {"en": "PDFs", "es": "PDFs"}, "Materiais e infoprodutos em PDF, direto do celular.": {"en": "Materials and info products in PDF, straight from your phone.", "es": "Materiales e infoproductos en PDF, directo desde el celular."}, "Três passos. Só isso.": {"en": "Three steps. That's it.", "es": "Tres pasos. Solo eso."}, "Dê a ideia": {"en": "Give the idea", "es": "Da la idea"}, "Digite ou cole seu roteiro. No PC, escolha estilo e formato. No celular, escolha a duração: 30, 45 ou 60 s.": {"en": "Type or paste your script. On PC, choose style and format. On mobile, choose the length: 30, 45 or 60 s.", "es": "Escribe o pega tu guion. En la PC, elige estilo y formato. En el celular, elige la duración: 30, 45 o 60 s."}, "A equipe de IA trabalha": {"en": "The AI team goes to work", "es": "El equipo de IA trabaja"}, "No PC: roteiro, narração, imagens, legendas, trilha e miniatura. No celular: cenas, imagens com movimento de câmera, voz e legendas.": {"en": "On PC: script, narration, images, captions, music and thumbnail. On mobile: scenes, images with camera movement, voice and captions.", "es": "En la PC: guion, narración, imágenes, subtítulos, música y miniatura. En el celular: escenas, imágenes con movimiento de cámara, voz y subtítulos."}, "Salve e poste": {"en": "Save and post", "es": "Guarda y publica"}, "Vertical para TikTok, Reels e Shorts. No celular, o vídeo já fica salvo no aparelho, com o texto de postagem pronto.": {"en": "Vertical for TikTok, Reels and Shorts. On mobile, the video is already saved on your device, with the post text ready.", "es": "Vertical para TikTok, Reels y Shorts. En el celular, el video ya queda guardado en el aparato, con el texto de publicación listo."}, "Um estúdio completo, onde você estiver": {"en": "A complete studio, wherever you are", "es": "Un estudio completo, donde estés"}, "Recurso": {"en": "Feature", "es": "Función"}, "Vídeo da ideia ao pronto": {"en": "Idea-to-finished video", "es": "Video de la idea al resultado"}, "Sim": {"en": "Yes", "es": "Sí"}, "Sim, de 30, 45 ou 60 s": {"en": "Yes, 30, 45 or 60 s", "es": "Sí, de 30, 45 o 60 s"}, "Roteiro escrito pelo app ou colado por você": {"en": "Script written by the app or pasted by you", "es": "Guion escrito por la app o pegado por ti"}, "Voz e legendas": {"en": "Voice and captions", "es": "Voz y subtítulos"}, "Imagens com movimento de câmera": {"en": "Images with camera movement", "es": "Imágenes con movimiento de cámara"}, "IA local, sem custo por vídeo": {"en": "Local AI, no cost per video", "es": "IA local, sin costo por video"}, "Sim, no modo grátis": {"en": "Yes, in free mode", "es": "Sí, en modo gratis"}, "Gemini com a sua chave": {"en": "Gemini with your own key", "es": "Gemini con tu propia clave"}, "Salvar, compartilhar e texto para postar": {"en": "Save, share and post text", "es": "Guardar, compartir y texto para publicar"}, "Vídeos em português, inglês e espanhol": {"en": "Videos in Portuguese, English and Spanish", "es": "Videos en portugués, inglés y español"}, "Backing tracks e sons relaxantes": {"en": "Backing tracks and relaxing sounds", "es": "Backing tracks y sonidos relajantes"}, "Piloto automático, aprovar e agenda": {"en": "Autopilot, approve and schedule", "es": "Piloto automático, aprobar y agenda"}, "Vídeos prontos e PDFs com criativos": {"en": "Finished videos and PDFs with ad creatives", "es": "Videos listos y PDFs con creativos"}, "24+ estilos visuais": {"en": "24+ visual styles", "es": "Más de 24 estilos visuales"}, "1 estilo: fotorrealista": {"en": "1 style: photorealistic", "es": "1 estilo: fotorrealista"}, "Gestor de qualidade, nota de 0 a 100 (83 → 95)": {"en": "Quality manager, score from 0 to 100 (83 → 95)", "es": "Gestor de calidad, nota de 0 a 100 (83 → 95)"}, "Só no PC": {"en": "PC only", "es": "Solo en PC"}, "4 formatos: história, série, tira, série-jogo": {"en": "4 formats: story, series, strip, game series", "es": "4 formatos: historia, serie, tira, serie-juego"}, "Bônus: Escritório 3D": {"en": "Bonus: 3D Office", "es": "Bono: Oficina 3D"}, "No PC, cada vídeo já sai com criativos de anúncio como estes, prontos para postar ou impulsionar.": {"en": "On PC, every video also comes with ad creatives like these, ready to post or boost.", "es": "En la PC, cada video ya sale con creativos de anuncio como estos, listos para publicar o impulsar."}, "Para quem é": {"en": "Who it's for", "es": "Para quién es"}, "Quem só tem celular": {"en": "Phone-only people", "es": "Quien solo tiene celular"}, "Sem PC? Abra o Estúdio no navegador, instale na tela inicial e faça vídeos de até 60 s no próprio aparelho. Uma saída simples para começar hoje.": {"en": "No PC? Open the Studio in your browser, install it on your home screen and make videos up to 60 s on the device itself. A simple way to start today.", "es": "¿Sin PC? Abre el Estudio en el navegador, instálalo en la pantalla de inicio y haz videos de hasta 60 s en el propio aparato. Una salida simple para empezar hoy."}, "Quem quer começar um canal": {"en": "People starting a channel", "es": "Quien quiere empezar un canal"}, "Sem saber editar e sem aparecer. A ideia vira vídeo pronto para postar com frequência.": {"en": "No editing skills and no being on camera. Your idea becomes a finished video, ready to post often.", "es": "Sin saber editar y sin aparecer. La idea se vuelve un video listo para publicar con frecuencia."}, "Quem já tem canal e quer produzir mais": {"en": "People with a channel who want to produce more", "es": "Quien ya tiene canal y quiere producir más"}, "Mais vídeos sem mais horas. Use seu roteiro, padronize a qualidade com o gestor no PC e esqueça o custo por crédito.": {"en": "More videos without more hours. Use your own script, standardize quality with the manager on PC and forget about per-credit costs.", "es": "Más videos sin más horas. Usa tu guion, estandariza la calidad con el gestor en la PC y olvida el costo por crédito."}, "Músicos, agências e social media": {"en": "Musicians, agencies and social media managers", "es": "Músicos, agencias y social media"}, "Backing tracks para estudar e postar, volume para vários clientes e PDFs com criativos para vender infoprodutos.": {"en": "Backing tracks to practice and post, volume for several clients and PDFs with creatives to sell info products.", "es": "Backing tracks para estudiar y publicar, volumen para varios clientes y PDFs con creativos para vender infoproductos."}, "Na mão ou com o Estúdio Crew55": {"en": "By hand or with Estúdio Crew55", "es": "A mano o con Estúdio Crew55"}, "Tarefa": {"en": "Task", "es": "Tarea"}, "Na mão": {"en": "By hand", "es": "A mano"}, "Com o Estúdio Crew55": {"en": "With Estúdio Crew55", "es": "Con Estúdio Crew55"}, "Roteiro": {"en": "Script", "es": "Guion"}, "Horas pesquisando e escrevendo": {"en": "Hours researching and writing", "es": "Horas investigando y escribiendo"}, "O app escreve as cenas, ou você cola o seu": {"en": "The app writes the scenes, or you paste yours", "es": "La app escribe las escenas, o pegas el tuyo"}, "Narração": {"en": "Narration", "es": "Narración"}, "Gravar, regravar, limpar o áudio": {"en": "Record, re-record, clean the audio", "es": "Grabar, regrabar, limpiar el audio"}, "Voz pronta no vídeo": {"en": "Voice ready in the video", "es": "Voz lista en el video"}, "Imagens": {"en": "Images", "es": "Imágenes"}, "Banco de imagens ou ilustrador pago": {"en": "Stock images or a paid illustrator", "es": "Banco de imágenes o ilustrador pago"}, "Uma imagem por cena": {"en": "One image per scene", "es": "Una imagen por escena"}, "Edição e legendas": {"en": "Editing and captions", "es": "Edición y subtítulos"}, "Horas no editor, muitas vezes só no computador": {"en": "Hours in the editor, often computer-only", "es": "Horas en el editor, muchas veces solo en computadora"}, "Movimento de câmera e legendas, no PC ou no celular": {"en": "Camera movement and captions, on PC or mobile", "es": "Movimiento de cámara y subtítulos, en PC o en celular"}, "Onde fazer": {"en": "Where to do it", "es": "Dónde hacerlo"}, "PC com programa pesado": {"en": "A PC with heavy software", "es": "PC con programa pesado"}, "PC ou celular": {"en": "PC or phone", "es": "PC o celular"}, "Revisão": {"en": "Review", "es": "Revisión"}, "Assistir tudo procurando erro": {"en": "Watch everything looking for mistakes", "es": "Ver todo buscando errores"}, "Gestor de qualidade com nota de 0 a 100, no PC": {"en": "Quality manager with a 0 to 100 score, on PC", "es": "Gestor de calidad con nota de 0 a 100, en la PC"}, "Custo": {"en": "Cost", "es": "Costo"}, "Editor, créditos e assinaturas": {"en": "Editor, credits and subscriptions", "es": "Editor, créditos y suscripciones"}, "R$ 59, uma vez": {"en": "US$15, once", "es": "US$15, una vez"}, "PC e celular. Tudo isso por R$ 59. Uma vez.": {"en": "PC and phone. All this for US$15. Once.", "es": "PC y celular. Todo esto por US$15. Una vez."}, "R$": {"en": "US$", "es": "US$"}, "59": {"en": "15", "es": "15"}, "Pagamento único. Sem mensalidade. PC e celular Android na mesma compra.": {"en": "One-time payment. No subscription. PC and Android phone in the same purchase.", "es": "Pago único. Sin mensualidad. PC y celular Android en la misma compra."}, "Peça seu app agora": {"en": "Get your app now", "es": "Pide tu app ahora"}, "Fora do Brasil? Pague US$ 15": {"en": "Buy now: US$15", "es": "Comprar ahora: US$15"}, "Estúdio Crew55 no PC (Windows): vídeos, 24+ estilos, formatos e gestor de qualidade": {"en": "Estúdio Crew55 on PC (Windows): videos, 24+ styles, formats and quality manager", "es": "Estúdio Crew55 en PC (Windows): videos, más de 24 estilos, formatos y gestor de calidad"}, "Estúdio Crew55 no celular: Ideia, Cenas e Vídeo em 30, 45 ou 60 s": {"en": "Estúdio Crew55 on your phone: Idea, Scenes and Video in 30, 45 or 60 s", "es": "Estúdio Crew55 en tu celular: Idea, Escenas y Video en 30, 45 o 60 s"}, "Infoprodutos em PDF com Reels e criativos": {"en": "Info products in PDF with Reels and creatives", "es": "Infoproductos en PDF con Reels y creativos"}, "Vídeos em português, inglês e espanhol, com mais idiomas a caminho": {"en": "Videos in Portuguese, English and Spanish, with more languages on the way", "es": "Videos en portugués, inglés y español, con más idiomas en camino"}, "Instalação com passo a passo guiado": {"en": "Guided step-by-step installation", "es": "Instalación guiada paso a paso"}, "Suporte vitalício e vídeo-aulas": {"en": "Lifetime support and video lessons", "es": "Soporte de por vida y videolecciones"}, "Precisa de um PC ou celular potente? Não.": {"en": "Do you need a powerful PC or phone? No.", "es": "¿Necesitas una PC o un celular potente? No."}, "Recomendado: Windows 10 ou 11 e placa de vídeo NVIDIA. Em PCs mais simples ele roda também, só demora um pouco mais.": {"en": "Recommended: Windows 10 or 11 and an NVIDIA graphics card. On simpler PCs it runs too, it just takes a little longer.", "es": "Recomendado: Windows 10 u 11 y tarjeta de video NVIDIA. En PCs más simples también funciona, solo tarda un poco más."}, "Celular": {"en": "Phone", "es": "Celular"}, "Recomendado: Android com Snapdragon 8 Gen 1 ou mais novo e 8 GB de RAM, como o Galaxy S22. Em celulares mais simples ele roda também, só demora um pouco mais.": {"en": "Recommended: Android with Snapdragon 8 Gen 1 or newer and 8 GB of RAM, like the Galaxy S22. On simpler phones it runs too, it just takes a little longer.", "es": "Recomendado: Android con Snapdragon 8 Gen 1 o más nuevo y 8 GB de RAM, como el Galaxy S22. En celulares más simples también funciona, solo tarda un poco más."}, "A ideia é que todo mundo possa ter o seu estúdio. Quanto mais potente o aparelho, mais rápido fica.": {"en": "The idea is that everyone can have their own studio. The more powerful the device, the faster it goes.", "es": "La idea es que todos puedan tener su propio estudio. Cuanto más potente el aparato, más rápido va."}, "Dúvidas comuns": {"en": "Common questions", "es": "Preguntas frecuentes"}, "Funciona no celular?": {"en": "Does it work on a phone?", "es": "¿Funciona en el celular?"}, "Funciona. O Estúdio abre no navegador do celular e pode ser instalado na tela inicial como app. Você segue três passos, Ideia, Cenas e Vídeo, e o app monta o vídeo no próprio aparelho, com 30, 45 ou 60 s.": {"en": "Yes. The Studio opens in your phone's browser and can be installed on your home screen like an app. You follow three steps, Idea, Scenes and Video, and the app builds the video on the device, in 30, 45 or 60 s.", "es": "Sí. El Estudio abre en el navegador del celular y se puede instalar en la pantalla de inicio como app. Sigues tres pasos, Idea, Escenas y Video, y la app arma el video en el propio aparato, de 30, 45 o 60 s."}, "Funciona no iPhone?": {"en": "Does it work on iPhone?", "es": "¿Funciona en iPhone?"}, "Ainda não confirmamos o uso no iPhone, então preferimos não prometer. Por enquanto, só Android. Quer saber antes de comprar? Escreva para crew55012@gmail.com.": {"en": "We haven't confirmed iPhone use yet, so we'd rather not promise it. For now, Android only. Want to know before buying? Write to crew55012@gmail.com.", "es": "Todavía no confirmamos el uso en iPhone, así que preferimos no prometerlo. Por ahora, solo Android. ¿Quieres saber antes de comprar? Escribe a crew55012@gmail.com."}, "Preciso de um PC ou celular potente?": {"en": "Do I need a powerful PC or phone?", "es": "¿Necesito una PC o un celular potente?"}, "Não. Recomendamos um aparelho mais novo para ficar rápido, mas o Estúdio roda também em PCs e celulares mais simples, só demora um pouco mais.": {"en": "No. We recommend a newer device for speed, but the Studio also runs on simpler PCs and phones, it just takes a little longer.", "es": "No. Recomendamos un aparato más nuevo para que sea rápido, pero el Estudio funciona también en PCs y celulares más simples, solo tarda un poco más."}, "Até quando tenho suporte?": {"en": "How long do I get support?", "es": "¿Hasta cuándo tengo soporte?"}, "O suporte é vitalício. Enquanto você usar o Estúdio Crew55, tem uma equipe à disposição, por e-mail e pelo Instagram. Você nunca fica na mão.": {"en": "Support is lifetime. As long as you use Estúdio Crew55, a team is available to help by email and on Instagram. You are never left on your own.", "es": "El soporte es de por vida. Mientras uses Estúdio Crew55, hay un equipo a tu disposición por e-mail e Instagram. Nunca te quedas solo."}, "Em quais idiomas posso criar vídeos?": {"en": "Which languages can I make videos in?", "es": "¿En qué idiomas puedo crear videos?"}, "Hoje em português, inglês e espanhol. Vamos adicionando novos idiomas para você publicar para públicos de vários países.": {"en": "Today in Portuguese, English and Spanish. We keep adding new languages so you can publish to audiences in many countries.", "es": "Hoy en portugués, inglés y español. Vamos agregando nuevos idiomas para que publiques para audiencias de varios países."}, "Preciso de PC?": {"en": "Do I need a PC?", "es": "¿Necesito una PC?"}, "Não para começar. Um celular Android já cria vídeos de até 60 s. O PC (Windows) entra se você quiser a versão completa, com mais estilos e o gestor de qualidade.": {"en": "Not to start. An Android phone already makes videos up to 60 s. The PC (Windows) comes in if you want the full version, with more styles and the quality manager.", "es": "No para empezar. Un celular Android ya crea videos de hasta 60 s. La PC (Windows) entra si quieres la versión completa, con más estilos y el gestor de calidad."}, "É mensal?": {"en": "Is it monthly?", "es": "¿Es mensual?"}, "Não. São R$ 59 em pagamento único, para PC e celular.": {"en": "No. It's a one-time payment of US$15, for PC and phone.", "es": "No. Es un pago único de US$15, para PC y celular."}, "Preciso saber editar vídeo?": {"en": "Do I need to know how to edit video?", "es": "¿Necesito saber editar video?"}, "Não. Você dá a ideia ou cola o roteiro e o app faz o resto.": {"en": "No. You give the idea or paste the script and the app does the rest.", "es": "No. Das la idea o pegas el guion y la app hace el resto."}, "Vou gastar com IA a cada vídeo?": {"en": "Will I pay for AI on every video?", "es": "¿Voy a gastar en IA con cada video?"}, "Com as IAs locais, não há custo por vídeo, no PC e no celular (modo grátis). Se preferir o Gemini, você usa a sua chave e paga direto ao provedor.": {"en": "With local AIs, there's no cost per video, on PC and phone (free mode). If you prefer Gemini, you use your own key and pay the provider directly.", "es": "Con las IAs locales, no hay costo por video, en PC y celular (modo gratis). Si prefieres Gemini, usas tu propia clave y pagas directo al proveedor."}, "Os vídeos ficam com cara de IA malfeita?": {"en": "Do the videos look like bad AI?", "es": "¿Los videos parecen IA mal hecha?"}, "No PC, o gestor de qualidade dá nota de 0 a 100, aponta defeitos e corrige antes de entregar. No celular, o estilo é fotorrealista. Veja os exemplos reais nesta página, incluindo um feito no celular. A geração leva alguns minutos.": {"en": "On PC, the quality manager gives a 0 to 100 score, points out flaws and fixes them before delivery. On mobile, the style is photorealistic. See the real examples on this page, including one made on a phone. Generation takes a few minutes.", "es": "En la PC, el gestor de calidad da una nota de 0 a 100, señala defectos y los corrige antes de entregar. En el celular, el estilo es fotorrealista. Mira los ejemplos reales en esta página, incluido uno hecho en el celular. La generación tarda unos minutos."}, "Posso usar meu próprio roteiro?": {"en": "Can I use my own script?", "es": "¿Puedo usar mi propio guion?"}, "Pode, no PC e no celular. No celular, você pode colar o roteiro de uma IA de sua escolha, como Gemini ou ChatGPT.": {"en": "Yes, on PC and phone. On the phone, you can paste a script from an AI of your choice, like Gemini or ChatGPT.", "es": "Sí, en PC y en celular. En el celular, puedes pegar el guion de una IA de tu elección, como Gemini o ChatGPT."}, "É difícil de instalar?": {"en": "Is it hard to install?", "es": "¿Es difícil de instalar?"}, "No PC, a instalação tem passo a passo guiado e vídeo-aulas. No celular, é só abrir no navegador e instalar na tela inicial. Se travar, o suporte ajuda.": {"en": "On PC, installation has a guided step-by-step and video lessons. On the phone, just open it in the browser and install it on your home screen. If you get stuck, support helps.", "es": "En la PC, la instalación tiene paso a paso guiado y videolecciones. En el celular, solo abres en el navegador e instalas en la pantalla de inicio. Si te trabas, el soporte ayuda."}, "Vou ganhar dinheiro com isso?": {"en": "Will I make money with this?", "es": "¿Voy a ganar dinero con esto?"}, "O Estúdio Crew55 é uma ferramenta de produção: ele economiza seu tempo. O resultado de um canal depende do conteúdo, da frequência e das regras de cada plataforma.": {"en": "Estúdio Crew55 is a production tool: it saves you time. A channel's results depend on content, frequency and each platform's rules.", "es": "Estúdio Crew55 es una herramienta de producción: te ahorra tiempo. El resultado de un canal depende del contenido, la frecuencia y las reglas de cada plataforma."}, "Suporte vitalício. Você nunca fica na mão.": {"en": "Lifetime support. You're never left on your own.", "es": "Soporte de por vida. Nunca te quedas solo."}, "Suporte para sempre, sem custo extra": {"en": "Support for life, at no extra cost", "es": "Soporte para siempre, sin costo extra"}, "Quem compra tem suporte pelo tempo em que usar o Estúdio. Fale com a gente pelo e-mail ou pelo direct do Instagram. Respondemos em até 1 dia útil, de segunda a sexta. Dúvida sobre o celular ou sobre qual versão usar? Pode perguntar.": {"en": "Buyers get support for as long as they use the Studio. Reach us by email or Instagram DM. We reply within 1 business day, Monday to Friday. Questions about the phone version or which version to use? Just ask.", "es": "Quien compra tiene soporte mientras use el Estudio. Escríbenos por e-mail o por mensaje directo de Instagram. Respondemos en hasta 1 día hábil, de lunes a viernes. ¿Dudas sobre el celular o sobre qué versión usar? Pregunta."}, "Depois da compra": {"en": "After you buy", "es": "Después de la compra"}, "O pagamento é processado pela Kiwify.": {"en": "Payment is processed by Paddle.", "es": "El pago lo procesa Paddle."}, "Você recebe um e-mail com o link de download e a sua chave de licença.": {"en": "You get an email with the download link and your license key.", "es": "Recibes un e-mail con el enlace de descarga y tu clave de licencia."}, "A instalação é guiada, passo a passo. Travou? Mande um print para o suporte.": {"en": "Installation is guided, step by step. Stuck? Send a screenshot to support.", "es": "La instalación es guiada, paso a paso. ¿Te trabaste? Envía una captura al soporte."}, "A licença do PC ativa 1 computador. Trocou de PC ou formatou? O suporte transfere.": {"en": "The PC license activates 1 computer. Changed PC or reformatted? Support transfers it.", "es": "La licencia de la PC activa 1 computadora. ¿Cambiaste de PC o formateaste? El soporte la transfiere."}, "Não recebeu o e-mail? Confira o spam e escreva para nós com o e-mail usado na compra.": {"en": "Didn't get the email? Check spam and write to us with the email used for the purchase.", "es": "¿No recibiste el e-mail? Revisa el spam y escríbenos con el e-mail usado en la compra."}, "Sua ideia merece virar vídeo hoje, no PC ou no celular": {"en": "Your idea deserves to become a video today, on PC or phone", "es": "Tu idea merece volverse video hoy, en PC o en celular"}, "Uma equipe de IA no seu PC e no seu celular. Roteiro, voz, imagens, legendas e muito mais. R$ 59, uma vez.": {"en": "An AI team on your PC and on your phone. Script, voice, images, captions and much more. US$15, once.", "es": "Un equipo de IA en tu PC y en tu celular. Guion, voz, imágenes, subtítulos y mucho más. US$15, una vez."}, "Quero o Estúdio Crew55": {"en": "I want Estúdio Crew55", "es": "Quiero Estúdio Crew55"}, "Estúdio Crew55 é vendido por [NOME DO VENDEDOR], [CPF/CNPJ]. Pagamento processado pela Kiwify. Contato: crew55012@gmail.com · Instagram @crew55.io.": {"en": "Estúdio Crew55 is sold by [SELLER NAME], [TAX ID]. Payment processed by Paddle. Contact: crew55012@gmail.com · Instagram @crew55.io.", "es": "Estúdio Crew55 es vendido por [NOMBRE DEL VENDEDOR], [ID FISCAL]. Pago procesado por Paddle. Contacto: crew55012@gmail.com · Instagram @crew55.io."}, "Privacidade": {"en": "Privacy", "es": "Privacidad"}, "Coletamos só o necessário para vender, entregar e dar suporte. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.": {"en": "We collect only what's needed to sell, deliver and support. Payment is handled by Paddle; we don't see card data. Meta and Google pixels measure ads only with your consent. We don't sell your data. Ask for access, correction or deletion at crew55012@gmail.com. On PC, the software runs on your computer and does not send your videos to us. When you use online AIs with your key, like Gemini, the data goes to the provider you chose.", "es": "Recopilamos solo lo necesario para vender, entregar y dar soporte. El pago lo gestiona Paddle; no vemos datos de la tarjeta. Los píxeles de Meta y Google miden anuncios solo con tu consentimiento. No vendemos tus datos. Pide acceso, corrección o eliminación en crew55012@gmail.com. En la PC, el software funciona en tu computadora y no nos envía tus videos. Al usar IAs en línea con tu clave, como Gemini, los datos van al proveedor elegido."}, "Termos": {"en": "Terms", "es": "Términos"}, "O suporte é vitalício e vale enquanto o Estúdio Crew55 existir. Licença pessoal para 1 computador com Windows; troca de PC pelo suporte. O uso no celular segue as regras da sua compra. É proibido revender ou compartilhar a chave. Você é responsável pelo conteúdo que cria e por marcá-lo como gerado por IA quando a plataforma exigir. IAs online opcionais são cobradas pelos provedores. Você pode desistir da compra em até 7 dias (direito de arrependimento, art. 49 do CDC). Não há promessa de resultados, ganhos ou alcance.": {"en": "Support is lifetime and lasts as long as Estúdio Crew55 exists. Personal license for 1 Windows computer; PC changes through support. Phone use follows the rules of your purchase. Reselling or sharing the key is prohibited. You are responsible for the content you create and for labeling it as AI-generated when the platform requires. Optional online AIs are charged by the providers. You may withdraw from the purchase within 7 days (right of withdrawal, art. 49 of the Brazilian Consumer Code). There is no promise of results, earnings or reach.", "es": "El soporte es de por vida y vale mientras Estúdio Crew55 exista. Licencia personal para 1 computadora con Windows; el cambio de PC se hace por el soporte. El uso en el celular sigue las reglas de tu compra. Está prohibido revender o compartir la clave. Eres responsable del contenido que creas y de marcarlo como generado por IA cuando la plataforma lo exija. Las IAs en línea opcionales las cobran los proveedores. Puedes desistir de la compra en hasta 7 días (derecho de arrepentimiento, art. 49 del Código de Defensa del Consumidor de Brasil). No hay promesa de resultados, ganancias ni alcance."}, "© 2026 Crew55 · [CPF/CNPJ] · crew55012@gmail.com": {"en": "© 2026 Crew55 · [TAX ID] · crew55012@gmail.com", "es": "© 2026 Crew55 · [ID FISCAL] · crew55012@gmail.com"}, "Estúdio Crew55 · R$ 59": {"en": "Estúdio Crew55 · US$15", "es": "Estúdio Crew55 · US$15"}, "Usamos cookies e pixels de Meta e Google para medir nossos anúncios. Você aceita?": {"en": "We use cookies and Meta and Google pixels to measure our ads. Do you accept?", "es": "Usamos cookies y píxeles de Meta y Google para medir nuestros anuncios. ¿Aceptas?"}, "Recusar": {"en": "Decline", "es": "Rechazar"}, "Aceitar": {"en": "Accept", "es": "Aceptar"}, "Crew55, início": {"en": "Crew55, home", "es": "Crew55, inicio"}, "Seções": {"en": "Sections", "es": "Secciones"}, "Idioma": {"en": "Language", "es": "Idioma"}, "Vídeo feito no PC pelo Estúdio Crew55": {"en": "Video made on PC by Estúdio Crew55", "es": "Video hecho en PC por Estúdio Crew55"}, "Vídeo feito no celular pelo Estúdio Crew55": {"en": "Video made on a phone by Estúdio Crew55", "es": "Video hecho en el celular por Estúdio Crew55"}, "Vídeo de 40 s feito pelo Estúdio direto no celular": {"en": "40 s video made by the Studio right on a phone", "es": "Video de 40 s hecho por el Estudio directo en el celular"}, "Criativo feito pelo Estúdio Crew55: nenhum humano editou este vídeo": {"en": "Creative made by Estúdio Crew55: no human edited this video", "es": "Creativo hecho por Estúdio Crew55: ningún humano editó este video"}, "Segundo criativo de anúncio gerado pelo Estúdio Crew55": {"en": "Second ad creative generated by Estúdio Crew55", "es": "Segundo creativo de anuncio generado por Estúdio Crew55"}, "Terceiro criativo de anúncio gerado pelo Estúdio Crew55": {"en": "Third ad creative generated by Estúdio Crew55", "es": "Tercer creativo de anuncio generado por Estúdio Crew55"}, "Aviso de cookies": {"en": "Cookie notice", "es": "Aviso de cookies"}, "Estúdio Crew55 — da ideia ao vídeo pronto, no PC ou no celular | R$ 59": {"en": "Estúdio Crew55 — from idea to finished video, on PC or phone | US$15", "es": "Estúdio Crew55 — de la idea al video listo, en PC o celular | US$15"}, "Sua equipe de IA agora cabe no bolso: faça vídeos no PC ou no celular, com roteiro, voz, imagens e legendas. Estúdio Crew55 por R$ 59, pagamento único.": {"en": "Your AI team now fits in your pocket: make videos on PC or phone, with script, voice, images and captions. Estúdio Crew55 for US$15, one-time payment.", "es": "Tu equipo de IA ahora cabe en el bolsillo: haz videos en PC o celular, con guion, voz, imágenes y subtítulos. Estúdio Crew55 por US$15, pago único."}, "Estúdio Crew55 — sua equipe de IA, sempre online": {"en": "Estúdio Crew55 — your AI team, always on", "es": "Estúdio Crew55 — tu equipo de IA, siempre activo"}, "No PC ou no celular, você dá a ideia e o Estúdio Crew55 entrega o vídeo pronto. R$ 59, pagamento único.": {"en": "On PC or phone, you give the idea and Estúdio Crew55 delivers the finished video. US$15, one-time payment.", "es": "En PC o celular, das la idea y Estúdio Crew55 entrega el video listo. US$15, pago único."}, "Silenciar": {"en": "Mute", "es": "Silenciar"}};
+  var LANG='pt',KEY='crew55_lang',store=new WeakMap(),attrs=['alt','aria-label','title'];
+  var HTMLL={pt:'pt-BR',en:'en',es:'es'};
+  function norm(x){return x.replace(/\s+/g,' ').trim()}
+  function tr(pt){var e=D[norm(pt)];return (LANG==='pt'||!e)?pt:e[LANG]}
+  window.__t=function(pt){return tr(pt)};
+  function textNodes(){
+    var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+      var p=n.parentNode&&n.parentNode.nodeName;
+      if(p==='SCRIPT'||p==='STYLE'||!n.nodeValue.trim())return NodeFilter.FILTER_REJECT;return NodeFilter.FILTER_ACCEPT}});
+    var a=[],n;while(n=w.nextNode())a.push(n);return a;
+  }
+  function apply(){
+    textNodes().forEach(function(n){
+      if(!store.has(n))store.set(n,n.nodeValue);
+      var o=store.get(n),e=D[norm(o)];
+      if(LANG==='pt'||!e){n.nodeValue=o;return}
+      var lead=o.match(/^\s*/)[0],trail=o.match(/\s*$/)[0];
+      n.nodeValue=lead+e[LANG]+trail;
+    });
+    document.querySelectorAll('[alt],[aria-label],[title]').forEach(function(el){
+      attrs.forEach(function(a){
+        if(!el.hasAttribute(a))return;
+        var k='_pt_'+a;if(!el[k])el[k]=el.getAttribute(a);
+        var e=D[norm(el[k])];el.setAttribute(a,(LANG==='pt'||!e)?el[k]:e[LANG]);
+      });
+    });
+    var t=document.querySelector('title');if(!t._pt)t._pt=t.textContent;
+    var e=D[norm(t._pt)];t.textContent=(LANG==='pt'||!e)?t._pt:e[LANG];
+    document.querySelectorAll('meta[name="description"],meta[property="og:title"],meta[property="og:description"]').forEach(function(m){
+      if(!m._pt)m._pt=m.getAttribute('content');var e=D[norm(m._pt)];m.setAttribute('content',(LANG==='pt'||!e)?m._pt:e[LANG]);
+    });
+    document.documentElement.lang=HTMLL[LANG];
+    document.querySelectorAll('.langs button').forEach(function(b){b.setAttribute('aria-pressed',b.getAttribute('data-lang')===LANG?'true':'false')});
+  }
+  function set(l){LANG=l;try{localStorage.setItem(KEY,l)}catch(e){}apply()}
+  document.querySelectorAll('.langs button').forEach(function(b){b.addEventListener('click',function(){set(b.getAttribute('data-lang'))})});
+  /* fora do português, o checkout é o Paddle (US$ 15) */
+  document.addEventListener('click',function(ev){
+    if(LANG==='pt')return;
+    var a=ev.target.closest&&ev.target.closest('a[data-checkout][href*="pay.kiwify.com.br/xNEaOkx"]');
+    if(!a)return;ev.preventDefault();
+    try{Paddle.Checkout.open({items:[{priceId:'pri_01m84qps8cxbsrbvxnj6zt0mm9',quantity:1}]})}
+    catch(e){location.href='mailto:crew55012@gmail.com?subject=International%20purchase%20-%20Estudio%20Crew55'}
+  },true);
+  var q=null;try{q=new URLSearchParams(location.search).get('lang')}catch(e){}
+  var saved=null;try{saved=localStorage.getItem(KEY)}catch(e){}
+  var start=q||saved;
+  if(start&&HTMLL[start]&&start!=='pt')set(start);
+})();
+</script>
+<script>
+/* Rastreamento Estúdio Crew55 — colar antes de </body> (depois do código base do Meta Pixel). */
+(function () {
+  'use strict';
+  var CONFIG = {
+    GA4_ID: '',          // ex.: 'G-XXXXXXX'
+    GADS_ID: '',         // ex.: 'AW-XXXXXXX'
+    GADS_CHECKOUT_LABEL: '', // rótulo da conversão "begin_checkout" no Google Ads (opcional)
+    CONTENT_NAME: 'Estudio Crew55',
+    VALUE: 59,
+    CURRENCY: 'BRL',
+    KIWIFY_HOST: 'pay.kiwify.com.br',
+    PASS_PARAMS: ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term', 'fbclid', 'gclid', 'src', 'sck']
+  };
+
+  function fb() { try { if (typeof window.fbq === 'function') window.fbq.apply(null, arguments); } catch (e) {} }
+  function gt() { try { if (typeof window.gtag === 'function') window.gtag.apply(null, arguments); } catch (e) {} }
+
+  // Carrega gtag só se houver ID
+  var gid = CONFIG.GA4_ID || CONFIG.GADS_ID;
+  if (gid) {
+    window.dataLayer = window.dataLayer || [];
+    if (typeof window.gtag !== 'function') { window.gtag = function () { window.dataLayer.push(arguments); }; }
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(gid);
+    document.head.appendChild(s);
+    gt('js', new Date());
+    if (CONFIG.GA4_ID) gt('config', CONFIG.GA4_ID);
+    if (CONFIG.GADS_ID) gt('config', CONFIG.GADS_ID);
+  }
+
+  var item = { item_id: 'estudio-crew55', item_name: CONFIG.CONTENT_NAME, price: CONFIG.VALUE, quantity: 1 };
+  var fbData = { content_name: CONFIG.CONTENT_NAME, content_type: 'product', content_ids: ['estudio-crew55'], value: CONFIG.VALUE, currency: CONFIG.CURRENCY };
+
+  // ViewContent ao carregar
+  // (ViewContent já disparado após o consentimento)
+  gt('event', 'view_item', { currency: CONFIG.CURRENCY, value: CONFIG.VALUE, items: [item] });
+
+  // Repasse de UTMs / fbclid / gclid para links do Kiwify
+  function decorate() {
+    var src;
+    try { src = new URLSearchParams(window.location.search); } catch (e) { return; }
+    var links = document.querySelectorAll('a[data-checkout][href*="' + CONFIG.KIWIFY_HOST + '"]');
+    for (var i = 0; i < links.length; i++) {
+      try {
+        var u = new URL(links[i].href);
+        for (var j = 0; j < CONFIG.PASS_PARAMS.length; j++) {
+          var k = CONFIG.PASS_PARAMS[j], v = src.get(k);
+          if (v && !u.searchParams.has(k)) u.searchParams.set(k, v);
+        }
+        links[i].href = u.toString();
+      } catch (e) {}
+    }
+  }
+
+  // InitiateCheckout em qualquer [data-checkout] (Kiwify ou Paddle)
+  document.addEventListener('click', function (ev) {
+    var el = ev.target && ev.target.closest ? ev.target.closest('[data-checkout]') : null;
+    if (el) {
+      var href = el.getAttribute('href') || '';
+      var method = href.indexOf(CONFIG.KIWIFY_HOST) !== -1 ? 'kiwify' : 'paddle';
+      fb('track', 'InitiateCheckout', fbData);
+      gt('event', 'begin_checkout', { currency: CONFIG.CURRENCY, value: CONFIG.VALUE, items: [item], checkout_method: method });
+      if (CONFIG.GADS_ID && CONFIG.GADS_CHECKOUT_LABEL) {
+        gt('event', 'conversion', { send_to: CONFIG.GADS_ID + '/' + CONFIG.GADS_CHECKOUT_LABEL, value: CONFIG.VALUE, currency: CONFIG.CURRENCY });
+      }
+      return;
+    }
+    // Clique em vídeo de prova (elemento com data-proof-video ou <video>)
+    var v = ev.target && ev.target.closest ? ev.target.closest('[data-proof-video], video') : null;
+    if (v) videoPlay(v);
+  }, true);
+
+  var played = false;
+  function videoPlay(el) {
+    if (played) return; played = true;
+    var name = (el && (el.getAttribute('data-proof-video') || el.getAttribute('title'))) || 'prova';
+    fb('trackCustom', 'VideoPlay', { content_name: CONFIG.CONTENT_NAME, video: name });
+    gt('event', 'video_start', { video_title: name });
+  }
+  document.addEventListener('play', function (ev) {
+    if (ev.target && ev.target.tagName === 'VIDEO') videoPlay(ev.target);
+  }, true);
+
+  // Scroll 50% e 90%
+  var marks = { 50: 'Scroll50', 90: 'Scroll90' }, done = {};
+  function onScroll() {
+    var d = document.documentElement, b = document.body;
+    var h = Math.max(d.scrollHeight, b ? b.scrollHeight : 0) - window.innerHeight;
+    var pct = h > 0 ? ((window.pageYOffset || d.scrollTop) / h) * 100 : 100;
+    for (var m in marks) {
+      if (!done[m] && pct >= +m) {
+        done[m] = true;
+        fb('trackCustom', marks[m], { content_name: CONFIG.CONTENT_NAME });
+        gt('event', 'scroll', { percent_scrolled: +m });
+      }
+    }
+    if (done[50] && done[90]) window.removeEventListener('scroll', onScroll);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', decorate);
+  else decorate();
+})();
+</script>
+
+</body>
+</html>
