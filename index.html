@@ -274,6 +274,11 @@ html:not([lang="pt-BR"]) .intl{display:none!important}
 html:not([lang="pt-BR"]) .br-only{display:none!important}
 .nav .btn{white-space:nowrap}
 @media (max-width:820px){.nav{gap:10px}.nav .btn{padding:10px 14px;font-size:14px}.logo span{font-size:20px}}
+.topstrip{display:block;text-align:center;padding:8px 14px;background:var(--amb);color:var(--ink);font-size:14px;font-weight:600;text-decoration:none;line-height:1.3}
+.topstrip:hover{background:var(--amb2)}
+.topstrip u{margin-left:6px;white-space:nowrap}
+@media (max-width:520px){.topstrip{font-size:13px;padding:7px 10px}}
+html:not([lang="pt-BR"]) .topstrip,html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
 </style>
 </head>
 <body>
@@ -290,6 +295,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
     <a href="#recursos">O que faz</a>
     <a href="#oferta">Preço</a>
     <a href="#duvidas">Dúvidas</a>
+    <a class="nav-mat" href="infoprodutos.html">Materiais</a>
     <a href="#suporte">Suporte</a>
     <div class="langs" role="group" aria-label="Idioma">
       <button type="button" data-lang="pt" aria-pressed="true" aria-label="Português"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#009C3B"/><path d="M15 2.5 27 10.5 15 18.5 3 10.5z" fill="#FFDF00"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/></svg></button>
@@ -299,6 +305,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
     <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app</a>
   </nav>
 </div>
+<a class="topstrip" href="infoprodutos.html">Novo: materiais em PDF para imprimir <u>Ver materiais</u></a>
 </header>
 
 <main id="inicio">
