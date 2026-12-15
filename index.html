@@ -180,6 +180,14 @@ details p{padding:0 0 22px;color:#C9CED8}
 .lead .msg{min-height:24px;font:600 16px Figtree,sans-serif}
 .lead .msg.ok{color:#7be0a0}.lead .msg.err{color:#ff8a80}
 .lead button[disabled]{opacity:.6;cursor:wait}
+.lead .req{background:var(--ink2);border:1px solid var(--line);border-left:3px solid var(--amb);border-radius:12px;padding:14px 16px;margin-bottom:22px;font-size:15px;color:#C9CED8}
+.lead .optl{font-weight:400;color:var(--steel)}
+.lead select{background:var(--ink2);border:1px solid var(--line);border-radius:12px;padding:15px 16px;font:500 17px Figtree,sans-serif;color:var(--paper);width:100%}
+.lead select:focus-visible{outline:2px solid var(--amb);outline-offset:1px}
+.lead .consent a{color:var(--amb)}
+.lead .rules{margin-top:36px;border-top:1px solid var(--line);padding-top:24px}
+.lead .rules h3{font:700 19px Figtree,sans-serif;margin-bottom:10px}
+.lead .rules ul{padding-left:20px;display:grid;gap:6px;color:#C9CED8;font-size:15px}
 footer{border-top:1px solid var(--line);padding:48px 0 110px;font-size:14px;color:var(--steel)}
 footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
 footer h4{color:var(--paper);font:600 15px Figtree,sans-serif;margin-bottom:8px}
@@ -288,7 +296,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
       <button type="button" data-lang="en" aria-pressed="false" aria-label="English"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#fff"/><g fill="#B22234"><rect width="30" height="1.6"/><rect y="3.2" width="30" height="1.6"/><rect y="6.4" width="30" height="1.6"/><rect y="9.6" width="30" height="1.6"/><rect y="12.8" width="30" height="1.6"/><rect y="16" width="30" height="1.6"/><rect y="19.2" width="30" height="1.8"/></g><rect width="13" height="11.2" fill="#3C3B6E"/></svg></button>
       <button type="button" data-lang="es" aria-pressed="false" aria-label="Español"><svg viewBox="0 0 30 21" aria-hidden="true"><rect width="30" height="21" fill="#AA151B"/><rect y="5.25" width="30" height="10.5" fill="#F1BF00"/></svg></button>
     </div>
-    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app</a>
+    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app</a>
   </nav>
 </div>
 </header>
@@ -302,7 +310,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
     <h1>Da ideia ao vídeo pronto. <span>No PC ou no celular.</span></h1>
     <p class="sub">Sua equipe de IA agora cabe no bolso. No PC, ela escreve o roteiro, narra, cria as imagens e coloca legendas, trilha e miniatura. No celular, o app monta o vídeo no próprio aparelho, com imagens em movimento, voz e legendas, em vários idiomas. Sem editar. Sem aparecer.</p>
     <div class="hero-cta">
-      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app <small>R$ 59, pagamento único</small></a>
+      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app <small>R$ 59, pagamento único</small></a>
       <p class="micro">PC e celular Android na mesma compra, com suporte vitalício. Os vídeos desta página foram feitos pelo Estúdio Crew55.</p>
     </div>
   </div>
@@ -367,7 +375,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
       <li><div><b>Vídeo</b><span>O app monta tudo no aparelho: imagens com movimento de câmera, voz e legendas, em 30, 45 ou 60 s. Leva alguns minutos.</span></div></li>
     </ol>
     <p class="note"><b>E o PC?</b> O celular é o jeito mais simples de começar. O PC continua sendo a fábrica completa: 24+ estilos visuais, gestor de qualidade, os 4 formatos e o Escritório 3D. Quem tem os dois usa os dois.</p>
-    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app <small>Celular Android</small></a>
+    <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app <small>Celular Android</small></a>
   </div>
 </div>
   <div class="wrap">
@@ -467,7 +475,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
       <p class="was br-only" style="font-size:22px;color:var(--steel);margin-top:14px">De <s>R$&nbsp;99</s> por</p>
       <p class="price" style="margin-top:4px"><sup>R$</sup>59</p>
       <p class="once">Pagamento único. Sem mensalidade. PC e celular Android na mesma compra.</p>
-      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app agora</a><br>
+      <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app agora</a><br>
       <button class="intl" type="button" data-checkout data-paddle="pri_01m84qps8cxbsrbvxnj6zt0mm9">Fora do Brasil? Pague US$ 15</button>
     </div>
     <div>
@@ -548,21 +556,39 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
 <section class="lead br-only" id="gratis">
 <div class="wrap"><div class="lead-box">
   <h2>Quer testar de graça? Vagas para os 100 primeiros</h2>
-  <p class="sub">Deixe seus dados e entraremos em contato pelo WhatsApp ou e-mail para liberar o Estúdio Crew55.</p>
+  <p class="sub">Deixe seus dados e enviamos o link de acesso do Estúdio Crew55 para o seu e-mail.</p>
+  <p class="req"><strong>Recomendado:</strong> celular Android com 8 GB de RAM (ex.: Galaxy S22) e PC com Windows 10/11, placa de vídeo recomendada. Aparelhos mais simples rodam, porém mais devagar. iPhone ainda não.</p>
   <form id="leadForm" novalidate>
     <label>Nome<input type="text" name="nome" autocomplete="name" required></label>
-    <label>CPF<input type="text" name="cpf" inputmode="numeric" autocomplete="off" maxlength="14" placeholder="000.000.000-00" required></label>
     <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
     <label>WhatsApp<input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required></label>
     <fieldset><legend>Quero usar em</legend>
       <label class="opt"><input type="radio" name="plataforma" value="PC e celular" checked> PC e celular</label>
       <label class="opt"><input type="radio" name="plataforma" value="Só PC"> Só PC</label>
     </fieldset>
+    <label>Modelo do seu celular <span class="optl">(opcional)</span><input type="text" name="celular" autocomplete="off" placeholder="Ex.: Galaxy S22"></label>
+    <label>Seu PC <span class="optl">(opcional)</span>
+      <select name="pc">
+        <option value="">Selecione</option>
+        <option>Windows 10/11 com placa NVIDIA</option>
+        <option>Windows 10/11 sem NVIDIA</option>
+        <option>Não tenho PC Windows</option>
+      </select>
+    </label>
     <div class="hp" aria-hidden="true"><label>Site<input type="text" name="site" tabindex="-1" autocomplete="off"></label></div>
-    <label class="consent"><input type="checkbox" name="aceite" required> Concordo em informar meus dados para receber contato da Crew55 sobre o acesso gratuito. Usamos o CPF só para identificar seu cadastro. Não vendemos seus dados. Peça exclusão em crew55012@gmail.com.</label>
+    <label class="consent"><input type="checkbox" name="aceite" required> <span>Concordo em informar meus dados para receber o link de acesso e comunicações sobre novidades do Estúdio Crew55. Não vendemos seus dados e você pode pedir a exclusão a qualquer momento. Leia a <a href="#privacidade">política de privacidade</a>.</span></label>
     <button class="btn btn-buy" type="submit" id="leadBtn">Quero meu acesso grátis</button>
     <p class="msg" id="leadMsg" role="status" aria-live="polite"></p>
   </form>
+  <div class="rules" id="regras">
+    <h3>Regras da oferta</h3>
+    <ul>
+      <li>Acesso grátis à versão BETA do Estúdio Crew55 para os 100 primeiros cadastros.</li>
+      <li>Ao atingir 100 cadastros, a oferta encerra.</li>
+      <li>Em troca, pedimos que você nos reporte erros e sugestões.</li>
+      <li>Atualizações futuras poderão ser pagas; quem participou terá condição especial.</li>
+    </ul>
+  </div>
 </div></div>
 </section>
 
@@ -570,7 +596,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
 <div class="wrap">
   <h2>Sua ideia merece virar vídeo hoje, no PC ou no celular</h2>
   <p>Uma equipe de IA no seu PC e no seu celular. Roteiro, voz, imagens, legendas e muito mais. R$ 59, uma vez.</p>
-  <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Quero o Estúdio Crew55</a>
+  <a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Quero o Estúdio Crew55</a>
   <p class="combos br-only">Quer mais? <a data-checkout href="https://pay.kiwify.com.br/ZNgHqbb">Combo Criador, Estúdio + Postador: R$ 74</a> · <a data-checkout href="https://pay.kiwify.com.br/UsDoo2G">Combo Completo: R$ 97</a></p>
 </div>
 </section>
@@ -580,15 +606,15 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
 <footer>
 <div class="wrap">
   <div class="cols">
-    <div><h4>Crew55</h4><p>Pagamento processado pela Kiwify. Contato: crew55012@gmail.com · Instagram @crew55.io.</p></div>
-    <div><h4>Privacidade</h4><p>Coletamos só o necessário para vender, entregar e dar suporte. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.</p></div>
+    <div><h4>Crew55</h4><p>Pagamento processado pela Kiwify. Contato: crew55012@gmail.com · Instagram @crew55.io. Veja também os <a href="infoprodutos.html">materiais para imprimir</a>.</p></div>
+    <div id="privacidade"><h4>Privacidade</h4><p>Coletamos só o necessário para vender, entregar e dar suporte. No cadastro grátis, usamos nome, e-mail e WhatsApp para enviar o seu link de acesso e comunicar novidades do produto. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.</p></div>
     <div><h4>Termos</h4><p>O suporte é vitalício e vale enquanto o Estúdio Crew55 existir. Licença pessoal para 1 computador com Windows; troca de PC pelo suporte. O uso no celular segue as regras da sua compra. É proibido revender ou compartilhar a chave. Você é responsável pelo conteúdo que cria e por marcá-lo como gerado por IA quando a plataforma exigir. IAs online opcionais são cobradas pelos provedores. Você pode desistir da compra em até 7 dias (direito de arrependimento, art. 49 do CDC). Não há promessa de resultados, ganhos ou alcance.</p></div>
   </div>
   <p class="base">© 2026 Crew55 · crew55012@gmail.com</p>
 </div>
 </footer>
 
-<div class="dock" id="dock"><strong>Estúdio Crew55 · R$ 59</strong><a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/xNEaOkx">Peça seu app</a></div>
+<div class="dock" id="dock"><strong>Estúdio Crew55 · R$ 59</strong><a class="btn btn-buy" data-checkout href="https://pay.kiwify.com.br/sZB5hQd">Peça seu app</a></div>
 
 <div class="cookie" id="cookie" role="dialog" aria-label="Aviso de cookies">
   Usamos cookies e pixels de Meta e Google para medir nossos anúncios. Você aceita?
@@ -602,30 +628,33 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
   var f=document.getElementById('leadForm'); if(!f) return;
   var msg=document.getElementById('leadMsg'), btn=document.getElementById('leadBtn');
   function say(t,c){msg.textContent=t;msg.className='msg '+(c||'')}
-  var cpfI=f.elements.cpf;
-  cpfI.addEventListener('input',function(){var d=cpfI.value.replace(/\D/g,'').slice(0,11);
-    cpfI.value=d.replace(/(\d{3})(\d)/,'$1.$2').replace(/(\d{3})\.(\d{3})(\d)/,'$1.$2.$3').replace(/(\d{3})\.(\d{3})\.(\d{3})(\d)/,'$1.$2.$3-$4')});
-  function cpfOk(c){c=c.replace(/\D/g,'');if(c.length!==11||/^(\d)\1+$/.test(c))return false;
-    for(var t=9;t<11;t++){var s=0;for(var i=0;i<t;i++)s+=c[i]*(t+1-i);var d=(s*10)%11%10;if(d!=c[t])return false}return true}
+  /* UTMs: lidas da URL e guardadas na sessão (caso a pessoa navegue antes de enviar) */
+  var UK=['utm_source','utm_medium','utm_campaign','utm_content'], utm={};
+  try{var q=new URLSearchParams(location.search);
+    UK.forEach(function(k){var v=q.get(k)||sessionStorage.getItem('c55_'+k)||'';utm[k]=v;if(q.get(k))sessionStorage.setItem('c55_'+k,q.get(k))});
+  }catch(_){UK.forEach(function(k){utm[k]=utm[k]||''})}
   f.addEventListener('submit',function(e){
     e.preventDefault(); say('');
     var v=function(n){return (f.elements[n].value||'').trim()};
     if(v('site')) return;
     if(v('nome').length<3) return say('Digite seu nome.','err');
-    if(!cpfOk(v('cpf'))) return say('CPF inválido. Confira os números.','err');
     if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('email'))) return say('E-mail inválido.','err');
     var w=v('whatsapp').replace(/\D/g,''); if(w.length<10||w.length>13) return say('WhatsApp inválido. Use DDD + número.','err');
     if(!f.elements.aceite.checked) return say('Marque a caixa de concordância para enviar.','err');
     var plat=(f.querySelector('input[name=plataforma]:checked')||{}).value||'';
-    var body=new URLSearchParams({nome:v('nome'),cpf:v('cpf'),email:v('email'),whatsapp:v('whatsapp'),plataforma:plat,origem:location.href});
+    var data={nome:v('nome'),email:v('email'),whatsapp:v('whatsapp'),plataforma:plat,celular:v('celular').slice(0,80),pc:v('pc'),origem:location.origin+location.pathname};
+    UK.forEach(function(k){data[k]=(utm[k]||'').slice(0,150)});
     btn.disabled=true; say('Enviando...');
-    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body.toString()})
+    fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(data).toString()})
       .then(function(r){return r.json()})
       .then(function(j){
-        if(j&&j.ok){ f.reset(); say('Pronto! Recebemos seu cadastro. Em breve falamos com você.','ok');
-          try{ if(window.fbq) fbq('track','Lead'); }catch(_){} }
+        if(j&&j.ok){
+          f.reset(); say('Pronto! Você vai receber no seu e-mail o link de acesso em até 24 horas. Confira também a caixa de spam.','ok');
+          /* Lead SOMENTE após resposta OK do Apps Script */
+          try{ if(window.fbq) fbq('track','Lead',{content_name:'Estudio Crew55 - 100 gratis'}); }catch(_){}
+        }
         else if(j&&j.full){ say('As vagas gratuitas acabaram. Você ainda pode pedir o seu app pelo botão acima.','err') }
-        else if(j&&j.dup){ say('Este e-mail já está cadastrado. Aguarde nosso contato.','ok') }
+        else if(j&&j.dup){ say('Este e-mail já está cadastrado. Confira seu e-mail e a caixa de spam.','ok') }
         else { say('Não foi possível enviar. Tente de novo ou escreva para crew55012@gmail.com.','err') }
       })
       .catch(function(){ say('Não foi possível enviar. Tente de novo ou escreva para crew55012@gmail.com.','err') })
@@ -732,7 +761,7 @@ html:not([lang="pt-BR"]) .br-only{display:none!important}
   /* fora do português, o checkout é o Paddle (US$ 15) */
   document.addEventListener('click',function(ev){
     if(LANG==='pt')return;
-    var a=ev.target.closest&&ev.target.closest('a[data-checkout][href*="pay.kiwify.com.br/xNEaOkx"]');
+    var a=ev.target.closest&&ev.target.closest('a[data-checkout][href*="pay.kiwify.com.br/sZB5hQd"]');
     if(!a)return;ev.preventDefault();
     try{Paddle.Checkout.open({items:[{priceId:'pri_01m84qps8cxbsrbvxnj6zt0mm9',quantity:1}]})}
     catch(e){location.href='mailto:crew55012@gmail.com?subject=International%20purchase%20-%20Estudio%20Crew55'}
