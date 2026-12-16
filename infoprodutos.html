@@ -415,7 +415,7 @@ var KITS=[
   {img:'natal/kit-3-ceia-e-casa.jpg',titulo:'Kit Ceia e Casa de Natal',sub:'Para organizar a ceia e decorar a casa',de:'68,50',link:'https://pay.kiwify.com.br/mZU7sDQ',itens:['Kit Festivo: Jogos em Família','Kit Natal Elegante: Decoração DIY','Nosso Caderno de Receitas de Natal','Planner de Festas: Natal e Ano Novo','Meu Ciclo: Retrospectiva 2026 & 2027']},
   {img:'natal/kit-4-natal-e-fim-de-ano.jpg',titulo:'Kit Natal e Fim de Ano',sub:'Para planejar as festas e fechar o ano',de:'66,50',link:'https://pay.kiwify.com.br/0lzHhkQ',itens:['Kit Natal Elegante: Decore e Celebre','Nosso Caderno de Receitas de Natal','Planner Festas de Fim de Ano 2026','Meu Ciclo: Retrospectiva e Novos Ares','Meu Primeiro Natal: Álbum de Memórias']}
 ];
-var PACOTE={img:'natal/pacote-4-kits.jpg',titulo:'Pacote 4 Kits de Natal',sub:'Os 4 kits juntos, 20 PDFs',preco:'79,90',link:'https://pay.kiwify.com.br/iEp7tFD'};
+var PACOTE={img:'natal/pacote-4-kits.jpg',titulo:'Pacote 4 Kits de Natal',sub:'Os 4 kits juntos, 20 PDFs',preco:'39,90',de:'119,60',link:'https://pay.kiwify.com.br/iEp7tFD'};
 (function(){
   var k=document.getElementById('kits'),pk=document.getElementById('packKit');
   function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
@@ -425,7 +425,7 @@ var PACOTE={img:'natal/pacote-4-kits.jpg',titulo:'Pacote 4 Kits de Natal',sub:'O
     var ab=function(){abrirKit(x,String(KITS.indexOf(x)+1),x.titulo,x.sub,'R$ 29,90',x.link,false)};c.querySelector('.cover').onclick=c.querySelector('.cover-link').onclick=ab;
     k.appendChild(c);
   });
-  pk.innerHTML='<article class="pack-kit"><button class="kimg cover" type="button" aria-label="Ver páginas do '+PACOTE.titulo+'"><img loading="lazy" src="'+PACOTE.img+'" alt="Capa do '+PACOTE.titulo+'"><span class="peek">Ver páginas</span></button><div class="body"><span class="tagk">Melhor oferta</span><h3>'+PACOTE.titulo+'</h3><p>'+PACOTE.sub+'</p><div class="row"><span class="price">R$ '+PACOTE.preco+'</span><a class="btn btn-buy" target="_blank" rel="noopener" aria-label="Comprar '+PACOTE.titulo+' por R$ '+PACOTE.preco+'" href="'+PACOTE.link+'">Comprar pacote</a></div><button class="cover-link" type="button">Ver as páginas dos 4 kits</button></div></article>';
+  pk.innerHTML='<article class="pack-kit"><button class="kimg cover" type="button" aria-label="Ver páginas do '+PACOTE.titulo+'"><img loading="lazy" src="'+PACOTE.img+'" alt="Capa do '+PACOTE.titulo+'"><span class="peek">Ver páginas</span></button><div class="body"><span class="tagk">Melhor oferta</span><h3>'+PACOTE.titulo+'</h3><p>'+PACOTE.sub+'</p><div class="row"><span class="price"><span class="old">de R$ '+PACOTE.de+'</span>R$ '+PACOTE.preco+'</span><a class="btn btn-buy" target="_blank" rel="noopener" aria-label="Comprar '+PACOTE.titulo+' por R$ '+PACOTE.preco+'" href="'+PACOTE.link+'">Comprar pacote</a></div><button class="cover-link" type="button">Ver as páginas dos 4 kits</button></div></article>';
   pk.querySelector('.cover').onclick=pk.querySelector('.cover-link').onclick=function(){abrirKit(PACOTE,'pack',PACOTE.titulo,PACOTE.sub+'. Veja uma amostra de cada PDF.','R$ '+PACOTE.preco,PACOTE.link,true)};
 })();
 /* Prévia dos kits de Natal: capas e páginas de cada PDF (com marca d'água nas internas). */
