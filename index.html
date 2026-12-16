@@ -319,12 +319,12 @@ html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
   <div class="devices">
     <div class="phone">
       <span class="lab">No PC</span>
-      <video id="heroVid" src="estudio-crew55-tudo-o-que-ele-faz.mp4" poster="estudio-crew55-tudo-o-que-ele-faz.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo feito no PC pelo Estúdio Crew55"></video>
+      <video id="heroVid" src="estudio-crew55-tudo-o-que-ele-faz.mp4" poster="estudio-crew55-tudo-o-que-ele-faz.jpg" data-lazyplay muted loop playsinline preload="none" aria-label="Vídeo feito no PC pelo Estúdio Crew55"></video>
       <button class="sound" id="heroSound" type="button">Ativar som</button>
     </div>
     <div class="phone">
       <span class="lab">No celular</span>
-      <video src="no-celular.mp4" poster="no-celular.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo feito no celular pelo Estúdio Crew55"></video>
+      <video src="no-celular.mp4" poster="no-celular.jpg" data-lazyplay muted loop playsinline preload="none" aria-label="Vídeo feito no celular pelo Estúdio Crew55"></video>
       <span class="tag">Feito com IA</span>
     </div>
   </div>
@@ -701,6 +701,20 @@ html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
       catch(e){ location.href='mailto:crew55012@gmail.com?subject=International%20purchase%20-%20Estudio%20Crew55'; }
     });
   });
+})();
+
+/* vídeos do topo: começam só depois que a página carregou e enquanto aparecem na tela */
+(function(){
+  var vs=[].slice.call(document.querySelectorAll('video[data-lazyplay]'));
+  if(!vs.length) return;
+  function go(v){var p=v.play();if(p&&p.catch)p.catch(function(){})}
+  var ready=document.readyState==='complete';
+  if(!('IntersectionObserver' in window)){ if(ready) vs.forEach(go); else window.addEventListener('load',function(){vs.forEach(go)}); return; }
+  var vis=new Map();
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){vis.set(e.target,e.isIntersecting);if(e.isIntersecting){if(ready)go(e.target)}else e.target.pause()})},{rootMargin:'100px'});
+  vs.forEach(function(v){io.observe(v)});
+  function onLoad(){ready=true;vs.forEach(function(v){if(vis.get(v))go(v)})}
+  if(ready) onLoad(); else window.addEventListener('load',onLoad);
 })();
 
 /* vídeos: som do hero e prova tocando um por vez */
