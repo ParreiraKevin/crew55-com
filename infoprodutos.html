@@ -142,6 +142,24 @@ body:has(dialog[open]){overflow:hidden}
 .gl a{font-size:14px;color:var(--amb)}
 .os-msg{font-size:14px;color:var(--amb)}
 
+/* seção de Natal (kits) */
+.natal{margin:8px 0 56px;padding:28px 0 8px;border-top:1px solid var(--line)}
+.natal h2{font-size:clamp(28px,4vw,40px);font-weight:800}
+.natal-sub{color:var(--steel);margin:8px 0 24px}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px;margin-bottom:24px}
+.kit .kimg{background:var(--ink3);display:block}
+.kit .kimg img{width:100%;aspect-ratio:1200/640;object-fit:cover}
+.kit-list{list-style:none;display:grid;gap:4px;font-size:15px;color:#C9CED8;margin:4px 0 6px}
+.kit-list li{padding-left:18px;position:relative}
+.kit-list li:before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:2px;background:var(--amb)}
+.old{font-size:14px;color:var(--steel);text-decoration:line-through;display:block;margin-bottom:2px}
+.pack-kit{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,.9fr);border:2px solid var(--amb);border-radius:20px;overflow:hidden;background:var(--ink2)}
+.pack-kit .kimg{height:100%}.pack-kit .kimg img{width:100%;height:100%;object-fit:cover;aspect-ratio:1200/640}
+.pack-kit .body{padding:26px;gap:10px;justify-content:center}
+.pack-kit .tagk{align-self:flex-start;background:var(--amb);color:var(--ink);font:700 13px Figtree,sans-serif;border-radius:999px;padding:5px 12px}
+.pack-kit h3{font-size:28px;font-weight:800}
+@media (max-width:760px){.pack-kit{grid-template-columns:1fr}.pack-kit .kimg{height:auto}}
+
 /* cookies */
 .cookie{position:fixed;left:16px;bottom:16px;z-index:60;max-width:420px;background:var(--ink2);border:1px solid var(--line);border-radius:16px;padding:18px;font-size:14px;color:#C9CED8;display:none;box-shadow:0 12px 40px rgba(0,0,0,.5)}
 .cookie.show{display:block}
@@ -188,6 +206,13 @@ footer p{max-width:none}
     <div role="listitem"><b><i>2</i>Compre o PDF</b><span>Você recebe o arquivo em A4, pronto para imprimir.</span></div>
     <div role="listitem"><b><i>3</i>Imprima do seu jeito</b><span>Na sua impressora, numa gráfica online ou peça impresso.</span></div>
   </div>
+
+  <section class="natal" id="natal" aria-labelledby="natalTitle">
+    <h2 id="natalTitle">Kits de Natal</h2>
+    <p class="natal-sub">Cada kit tem 5 PDFs por R$ 29,90. Você recebe depois do pagamento e imprime em casa, em folha A4.</p>
+    <div class="kits" id="kits"></div>
+    <div id="packKit"></div>
+  </section>
 
   <div class="tools">
     <div class="chips" role="group" aria-label="Filtrar por tema" id="chips"></div>
@@ -336,7 +361,28 @@ var chips=document.getElementById('chips'),grid=document.getElementById('grid');
 NICHOS.forEach(function(n){var b=document.createElement('button');b.type='button';b.className='chip';b.textContent=n.nome;b.setAttribute('aria-pressed',n.id===filtro);b.onclick=function(){filtro=n.id;[].forEach.call(chips.children,function(c){c.setAttribute('aria-pressed',c===b)});render()};chips.appendChild(b)});
 document.getElementById('sort').onchange=function(){ordem=this.value;render()};
 
+/* Kits de Natal. Cada kit abre direto o checkout da Kiwify. */
+var KITS=[
+  {img:'natal/kit-1-criancas.jpg',titulo:'Kit Natal das Crianças',sub:'Para mães, pais e professoras de crianças de 2 a 10 anos',de:'61,50',link:'https://pay.kiwify.com.br/nbDJYGc',itens:['Natal Mágico: 40 Desenhos Fofos','Meu Primeiro Livro de Natal','Meu Divertido Caderno de Natal','Missões de Natal do Pipoca','Calendário de Natal: Contagem Mágica']},
+  {img:'natal/kit-2-familia-com-criancas.jpg',titulo:'Kit Natal em Família com Crianças',sub:'Para curtir o Natal todo mundo junto',de:'66,50',link:'https://pay.kiwify.com.br/BceAhYD',itens:['Meu Caderno de Atividades de Natal','As Missões de Natal do Faísca','Calendário do Advento: Contagem de Natal','Natal em Família: Kit de Jogos','Meu Primeiro Natal: Álbum de Memórias']},
+  {img:'natal/kit-3-ceia-e-casa.jpg',titulo:'Kit Ceia e Casa de Natal',sub:'Para organizar a ceia e decorar a casa',de:'68,50',link:'https://pay.kiwify.com.br/mZU7sDQ',itens:['Kit Festivo: Jogos em Família','Kit Natal Elegante: Decoração DIY','Nosso Caderno de Receitas de Natal','Planner de Festas: Natal e Ano Novo','Meu Ciclo: Retrospectiva 2026 & 2027']},
+  {img:'natal/kit-4-natal-e-fim-de-ano.jpg',titulo:'Kit Natal e Fim de Ano',sub:'Para planejar as festas e fechar o ano',de:'66,50',link:'https://pay.kiwify.com.br/0lzHhkQ',itens:['Kit Natal Elegante: Decore e Celebre','Nosso Caderno de Receitas de Natal','Planner Festas de Fim de Ano 2026','Meu Ciclo: Retrospectiva e Novos Ares','Meu Primeiro Natal: Álbum de Memórias']}
+];
+var PACOTE={img:'natal/pacote-4-kits.jpg',titulo:'Pacote 4 Kits de Natal',sub:'Os 4 kits juntos, 20 PDFs',preco:'79,90',link:'https://pay.kiwify.com.br/iEp7tFD'};
+(function(){
+  var k=document.getElementById('kits'),pk=document.getElementById('packKit');
+  function esc(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+  KITS.forEach(function(x){
+    var c=document.createElement('article');c.className='card kit';
+    c.innerHTML='<span class="kimg"><img loading="lazy" src="'+x.img+'" alt="Capa do '+esc(x.titulo)+'"></span><div class="body"><span class="niche">Kit de Natal · 5 PDFs · A4</span><h3>'+esc(x.titulo)+'</h3><p>'+esc(x.sub)+'</p><ul class="kit-list">'+x.itens.map(function(i){return '<li>'+esc(i)+'</li>'}).join('')+'</ul><div class="row"><span class="price"><span class="old">de R$ '+x.de+'</span>R$ 29,90</span><a class="btn btn-buy" target="_blank" rel="noopener" aria-label="Comprar '+esc(x.titulo)+' por R$ 29,90" href="'+x.link+'">Comprar kit</a></div></div>';
+    k.appendChild(c);
+  });
+  pk.innerHTML='<article class="pack-kit"><span class="kimg"><img loading="lazy" src="'+PACOTE.img+'" alt="Capa do '+PACOTE.titulo+'"></span><div class="body"><span class="tagk">Melhor oferta</span><h3>'+PACOTE.titulo+'</h3><p>'+PACOTE.sub+'</p><div class="row"><span class="price">R$ '+PACOTE.preco+'</span><a class="btn btn-buy" target="_blank" rel="noopener" aria-label="Comprar '+PACOTE.titulo+' por R$ '+PACOTE.preco+'" href="'+PACOTE.link+'">Comprar pacote</a></div></div></article>';
+})();
+function mostraNatal(){document.getElementById('natal').hidden=!(filtro==='todos'||filtro==='natal')}
+
 function render(){
+  mostraNatal();
   var l=P.filter(function(p){return filtro==='todos'||p.nicho===filtro||p.tags.indexOf(filtro)>=0});
   l.sort(function(a,b){return ordem==='price'?a.preco-b.preco:ordem==='pages'?b.paginas-a.paginas:a.rank-b.rank});
   grid.innerHTML='';document.getElementById('count').textContent=l.length+(l.length===1?' material':' materiais');
