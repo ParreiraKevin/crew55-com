@@ -560,7 +560,7 @@ html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
   <h2>Quer testar de graça? Vagas para os 100 primeiros</h2>
   <p class="sub">Deixe seus dados e enviamos o link de acesso do Estúdio Crew55 para o seu e-mail.</p>
   <p class="req"><strong>Recomendado:</strong> celular Android com 8 GB de RAM (ex.: Galaxy S22) e PC com Windows 10/11, placa de vídeo recomendada. Aparelhos mais simples rodam, porém mais devagar. iPhone ainda não.</p>
-  <form id="leadForm" novalidate>
+  <form id="leadForm" novalidate data-clarity-mask="True">
     <label>Nome<input type="text" name="nome" autocomplete="name" required></label>
     <label>E-mail<input type="email" name="email" autocomplete="email" required></label>
     <label>WhatsApp<input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" placeholder="(11) 90000-0000" required></label>
@@ -609,7 +609,7 @@ html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
 <div class="wrap">
   <div class="cols">
     <div><h4>Crew55</h4><p>Pagamento processado pela Kiwify. Contato: crew55012@gmail.com · Instagram @crew55.io. Veja também os <a href="infoprodutos.html">materiais para imprimir</a>.</p></div>
-    <div id="privacidade"><h4>Privacidade</h4><p>Coletamos só o necessário para vender, entregar e dar suporte. No cadastro grátis, usamos nome, e-mail e WhatsApp para enviar o seu link de acesso e comunicar novidades do produto. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.</p></div>
+    <div id="privacidade"><h4>Privacidade</h4><p>Coletamos só o necessário para vender, entregar e dar suporte. No cadastro grátis, usamos nome, e-mail e WhatsApp para enviar o seu link de acesso e comunicar novidades do produto. O pagamento é tratado pela Kiwify; não vemos dados do cartão. Pixels de Meta e Google medem anúncios só com o seu consentimento. Usamos o Microsoft Clarity para entender como o site é usado (gravações de sessão e mapas de calor anônimos). Campos de formulário, como nome, e-mail e WhatsApp, são mascarados e não são gravados. Isso só ocorre se você aceitar os cookies. Não vendemos seus dados. Peça acesso, correção ou exclusão em crew55012@gmail.com. No PC, o software roda no seu computador e não envia seus vídeos para nós. Ao usar IAs online com a sua chave, como o Gemini, os dados vão ao provedor escolhido.</p></div>
     <div><h4>Termos</h4><p>O suporte é vitalício e vale enquanto o Estúdio Crew55 existir. Licença pessoal para 1 computador com Windows; troca de PC pelo suporte. O uso no celular segue as regras da sua compra. É proibido revender ou compartilhar a chave. Você é responsável pelo conteúdo que cria e por marcá-lo como gerado por IA quando a plataforma exigir. IAs online opcionais são cobradas pelos provedores. Você pode desistir da compra em até 7 dias (direito de arrependimento, art. 49 do CDC). Não há promessa de resultados, ganhos ou alcance.</p></div>
   </div>
   <p class="base">© 2026 Crew55 · crew55012@gmail.com</p>
@@ -677,9 +677,18 @@ html:not([lang="pt-BR"]) .nav .nav-mat{display:none!important}
     fbq('init','2423349841807862');fbq('track','PageView');
     fbq('track','ViewContent',{content_name:'Estudio Crew55',value:59,currency:'BRL'});
   }
+  function loadClarity(){
+    if(window.clarity) return;
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zu1md812ei");
+  }
+  function loadTracking(){loadPixel();loadClarity()}
   var c=get();
-  if(c==='yes') loadPixel(); else if(c!=='no') box.classList.add('show');
-  document.getElementById('ckOk').onclick=function(){set('yes');box.classList.remove('show');loadPixel()};
+  if(c==='yes') loadTracking(); else if(c!=='no') box.classList.add('show');
+  document.getElementById('ckOk').onclick=function(){set('yes');box.classList.remove('show');loadTracking()};
   document.getElementById('ckNo').onclick=function(){set('no');box.classList.remove('show')};
 })();
 
