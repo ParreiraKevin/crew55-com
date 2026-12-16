@@ -113,6 +113,35 @@ body:has(dialog[open]){overflow:hidden}
 .cover-link{font:500 14px Figtree,sans-serif;color:var(--amb);background:none;border:0;text-align:left;cursor:pointer;text-decoration:underline;text-underline-offset:3px;padding:4px 0 0}
 @media (max-width:560px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-inline:-20px;padding-inline:20px}.chip{flex:none}}
 
+/* ordem de serviço */
+.os{position:relative;background:var(--ink2);border:1px solid var(--line);border-radius:20px;padding:28px 28px 26px;max-height:92vh;overflow:auto}
+.os .x{position:absolute;top:12px;right:12px;background:var(--ink);border:1px solid var(--line);color:var(--paper);border-radius:999px;width:40px;height:40px;font-size:22px;cursor:pointer}
+.os h2{font-size:28px;font-weight:800;padding-right:44px}
+.os h3{font-size:18px;font-weight:600;margin:0 0 10px}
+.os-sub{color:var(--steel);font-size:15px;margin:6px 0 20px}
+.os-grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+@media (max-width:820px){.os{padding:22px 18px 20px}.os-grid{grid-template-columns:1fr}.os .x{position:fixed;top:14px;right:14px;z-index:3}}
+#osForm{display:grid;gap:14px;align-content:start}
+#osForm label{display:grid;gap:6px;font:600 14px Figtree,sans-serif}
+#osForm select,#osForm input,#osForm textarea{background:var(--ink);color:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:400 16px Figtree,sans-serif;width:100%}
+#osForm textarea{min-height:72px;resize:vertical}
+#osForm .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#osForm small{font-weight:400;color:var(--steel);font-size:13px}
+.os-out{display:grid;gap:12px;align-content:start}
+#osText{white-space:pre-wrap;background:var(--sheet);color:#1C1F26;border-radius:10px;padding:16px;font:400 14px/1.55 ui-monospace,Menlo,Consolas,monospace;max-height:300px;overflow:auto}
+.os-actions{display:flex;flex-wrap:wrap;gap:8px}
+.os-actions .btn{padding:12px 16px}
+.os-find{display:grid;gap:10px;border-top:1px solid var(--line);padding-top:16px}
+.os-find p{font-size:14px;color:var(--steel)}
+.os-find .line{display:flex;gap:8px}
+.os-find input{flex:1;min-width:0;background:var(--ink);color:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:400 16px Figtree,sans-serif}
+.gl{list-style:none;display:grid;gap:8px}
+.gl li{border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:grid;gap:3px}
+.gl b{font:700 15px Figtree,sans-serif}
+.gl span{font-size:13px;color:var(--steel)}
+.gl a{font-size:14px;color:var(--amb)}
+.os-msg{font-size:14px;color:var(--amb)}
+
 footer{border-top:1px solid var(--line);padding:36px 0 48px;font-size:14px;color:var(--steel);margin-top:30px}
 footer p{max-width:none}
 </style>
@@ -186,9 +215,10 @@ footer p{max-width:none}
         <a class="btn btn-buy" id="pvBuy" target="_blank" rel="noopener">Comprar PDF</a>
       </div>
       <div class="opt">
-        <b>Imprimir numa gráfica online</b>
-        <span>Depois da compra, envie o PDF para a gráfica que preferir e receba em casa. Para livros de colorir, peça papel mais grosso (150 g ou mais).</span>
-        <div class="links"><a href="https://www.printi.com.br/" target="_blank" rel="noopener">Printi</a><a href="https://www.360imprimir.com.br/" target="_blank" rel="noopener">360imprimir</a></div>
+        <b>Imprimir numa gráfica perto de você</b>
+        <span>Escolha papel, capa e encadernação, gere a ordem de serviço pronta e encontre gráficas na sua região. Para livros de colorir, prefira papel de 150 g ou mais.</span>
+        <button class="btn btn-ghost" type="button" id="pvOs">Montar ordem de serviço</button>
+        <div class="links"><span>Ou online:</span><a href="https://www.printi.com.br/" target="_blank" rel="noopener">Printi</a><a href="https://www.360imprimir.com.br/" target="_blank" rel="noopener">360imprimir</a></div>
       </div>
       <div class="opt">
         <b>Receber impresso pela Crew55</b>
@@ -198,6 +228,64 @@ footer p{max-width:none}
       <p class="pv-note">As páginas da prévia têm marca d'água. O arquivo comprado vem sem ela.</p>
     </div>
     <div class="pv-bar"><span id="pvBarPrice"></span><a class="btn btn-buy" id="pvBarBuy" target="_blank" rel="noopener">Comprar PDF</a></div>
+  </div>
+</dialog>
+
+<dialog id="os" aria-labelledby="osTitle">
+  <div class="os">
+    <button class="x" type="button" id="osClose" aria-label="Fechar ordem de serviço">×</button>
+    <h2 id="osTitle">Imprimir numa gráfica perto de você</h2>
+    <p class="os-sub" id="osSub"></p>
+    <div class="os-grid">
+      <form id="osForm" onsubmit="return false">
+        <div class="two">
+          <label>Tamanho<select id="fTam"><option value="A4 (21 x 29,7 cm)">A4 (21 x 29,7 cm)</option><option value="A5 (14,8 x 21 cm), reduzido a partir do A4">A5 (14,8 x 21 cm)</option></select></label>
+          <label>Quantidade<input id="fQtd" type="number" min="1" max="500" value="1" inputmode="numeric"></label>
+        </div>
+        <label>Papel do miolo<select id="fPapel">
+          <option value="Sulfite 75 g (econômico)">Sulfite 75 g (econômico)</option>
+          <option value="Offset 90 g">Offset 90 g</option>
+          <option value="Couchê fosco 150 g" selected>Couchê fosco 150 g (bom para colorir)</option>
+          <option value="Couchê fosco 170 g">Couchê fosco 170 g (mais firme)</option>
+        </select></label>
+        <div class="two">
+          <label>Cor<select id="fCor"><option>Colorido</option><option>Preto e branco</option></select></label>
+          <label>Impressão<select id="fLado"><option value="frente e verso">Frente e verso</option><option value="só frente">Só frente</option></select></label>
+        </div>
+        <label>Encadernação<select id="fEnc">
+          <option value="Sem encadernação (folhas soltas)">Sem encadernação (folhas soltas)</option>
+          <option value="Espiral" selected>Espiral</option>
+          <option value="Wire-o">Wire-o</option>
+          <option value="Grampo (canoa)">Grampo (canoa)</option>
+          <option value="Capa mole (lombada colada)">Capa mole (lombada colada)</option>
+          <option value="Capa dura">Capa dura</option>
+        </select></label>
+        <label id="fCapaL">Capa<select id="fCapa">
+          <option value="Papel comum, igual ao miolo">Papel comum, igual ao miolo</option>
+          <option value="Papel mais grosso (couchê 250 g)">Papel mais grosso (couchê 250 g)</option>
+          <option value="Couchê 250 g com laminação fosca">Couchê 250 g com laminação fosca</option>
+          <option value="Com acetato transparente na frente">Com acetato transparente na frente</option>
+        </select></label>
+        <label>Observações <small>(opcional)</small><textarea id="fObs" maxlength="300" placeholder="Ex.: prazo, retirada ou entrega"></textarea></label>
+      </form>
+      <div class="os-out">
+        <h3>Ordem de serviço</h3>
+        <pre id="osText" tabindex="0" aria-live="polite"></pre>
+        <div class="os-actions">
+          <button class="btn btn-buy" type="button" id="osCopy">Copiar</button>
+          <a class="btn btn-ghost" id="osWpp" target="_blank" rel="noopener">Enviar por WhatsApp</a>
+          <a class="btn btn-ghost" id="osMail">Enviar por e-mail</a>
+        </div>
+        <p class="os-msg" id="osMsg" role="status"></p>
+        <div class="os-find">
+          <h3>Gráficas perto de você</h3>
+          <button class="btn btn-buy" type="button" id="osNear">Ver gráficas perto de mim</button>
+          <div class="line"><input id="osPlace" type="text" placeholder="ou digite sua cidade ou bairro" aria-label="Cidade ou bairro"><button class="btn btn-ghost" type="button" id="osGo">Buscar</button></div>
+          <ul class="gl" id="osList"></ul>
+          <p id="osNote">Peça o orçamento direto à gráfica. Leve ou envie o PDF que você comprou junto com a ordem de serviço.</p>
+        </div>
+      </div>
+    </div>
   </div>
 </dialog>
 
@@ -275,6 +363,82 @@ pvImg.onclick=function(){if(dlg._p)mostrar(dlg._p,(dlg._i+1)%4)};
 dlg.addEventListener('keydown',function(e){if(!dlg._p)return;var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();mostrar(dlg._p,(dlg._i+d+4)%4)}});
 document.getElementById('pvClose').onclick=function(){dlg.close()};
 dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close()});
+/* Ordem de serviço + gráficas por perto.
+   GMAPS_KEY: chave do Google Maps Platform (Places API New), restrita por referenciador aos nossos domínios.
+   Vazia = o botão abre o Google Maps já pesquisando "gráfica". */
+var GMAPS_KEY='';
+var os=document.getElementById('os'),osText=document.getElementById('osText'),osMsg=document.getElementById('osMsg'),osList=document.getElementById('osList');
+var $=function(id){return document.getElementById(id)};
+var COMCAPA=['Espiral','Wire-o','Capa mole (lombada colada)','Capa dura'];
+function textoOs(){
+  var p=os._p;if(!p)return '';
+  var enc=$('fEnc').value,capa=COMCAPA.indexOf(enc)>=0,fv=$('fLado').value==='frente e verso';
+  var folhas=fv?Math.ceil(p.paginas/2):p.paginas;
+  var l=['ORDEM DE SERVIÇO - IMPRESSÃO','',
+   'Material: '+p.titulo,
+   'Arquivo: PDF com '+p.paginas+' páginas (cliente envia junto)',
+   'Formato final: '+$('fTam').value,
+   'Quantidade: '+(Math.max(1,parseInt($('fQtd').value,10)||1))+' cópia(s)',
+   'Miolo: '+$('fPapel').value+', '+$('fCor').value.toLowerCase()+', '+$('fLado').value+' ('+folhas+' folhas por cópia)',
+   'Encadernação: '+enc];
+  if(capa)l.push('Capa: '+$('fCapa').value+(enc==='Capa dura'?' (a gráfica informa se precisa de arquivo de capa separado)':''));
+  var o=$('fObs').value.trim();if(o)l.push('Observações: '+o);
+  l.push('','Peço orçamento com prazo e valor, para retirada ou entrega.');
+  return l.join('\n');
+}
+function atualizaOs(){
+  $('fCapaL').style.display=COMCAPA.indexOf($('fEnc').value)>=0?'':'none';
+  var t=textoOs();osText.textContent=t;
+  $('osWpp').href='https://wa.me/?text='+encodeURIComponent(t);
+  $('osMail').href='mailto:?subject='+encodeURIComponent('Pedido de orçamento: '+os._p.titulo)+'&body='+encodeURIComponent(t);
+}
+function abrirOs(p){
+  os._p=p;$('osSub').textContent=p.titulo+' · '+p.paginas+' páginas · PDF A4';
+  osMsg.textContent='';osList.innerHTML='';
+  atualizaOs();
+  if(os.showModal)os.showModal();else os.setAttribute('open','');
+  $('osClose').focus();
+}
+$('pvOs').onclick=function(){if(dlg._p)abrirOs(dlg._p)};
+[].forEach.call($('osForm').elements,function(e){e.addEventListener('input',atualizaOs);e.addEventListener('change',atualizaOs)});
+$('osClose').onclick=function(){os.close()};
+os.addEventListener('click',function(e){if(e.target===os)os.close()});
+$('osCopy').onclick=function(){
+  var t=textoOs(),ok=function(){osMsg.textContent='Ordem copiada. Cole no WhatsApp ou no e-mail da gráfica.'};
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(ok,function(){selecionar()})}else selecionar();
+  function selecionar(){var r=document.createRange();r.selectNodeContents(osText);var s=getSelection();s.removeAllRanges();s.addRange(r);osMsg.textContent='Selecionei o texto. Use Ctrl+C (ou "Copiar" no celular).'}
+};
+function mapsLink(q){return 'https://www.google.com/maps/search/'+encodeURIComponent(q)}
+function dist(a,b,c,d){var R=6371,r=Math.PI/180,x=(c-a)*r,y=(d-b)*r,h=Math.sin(x/2)*Math.sin(x/2)+Math.cos(a*r)*Math.cos(c*r)*Math.sin(y/2)*Math.sin(y/2);return 2*R*Math.asin(Math.sqrt(h))}
+function listar(places,pos){
+  osList.innerHTML='';
+  if(!places||!places.length){osMsg.textContent='Não achei gráficas aqui. Tente outro bairro ou cidade.';return}
+  places.forEach(function(pl){
+    var li=document.createElement('li'),b=document.createElement('b'),a=document.createElement('span'),k=document.createElement('a');
+    b.textContent=(pl.displayName&&pl.displayName.text)||'Gráfica';
+    var d='';if(pos&&pl.location)d=' · a '+dist(pos.lat,pos.lng,pl.location.latitude,pl.location.longitude).toFixed(1).replace('.',',')+' km';
+    a.textContent=(pl.formattedAddress||'')+d;
+    k.textContent='Ver telefone e horário no Google Maps';k.href=pl.googleMapsUri||mapsLink(b.textContent);k.target='_blank';k.rel='noopener';
+    li.appendChild(b);li.appendChild(a);li.appendChild(k);osList.appendChild(li);
+  });
+  osMsg.textContent='';
+}
+function buscar(q,pos){
+  if(!GMAPS_KEY){window.open(mapsLink(q),'_blank','noopener');return}
+  osMsg.textContent='Buscando gráficas...';
+  var body={textQuery:q,languageCode:'pt-BR',regionCode:'BR',maxResultCount:8};
+  if(pos)body.locationBias={circle:{center:{latitude:pos.lat,longitude:pos.lng},radius:6000}};
+  fetch('https://places.googleapis.com/v1/places:searchText',{method:'POST',headers:{'Content-Type':'application/json','X-Goog-Api-Key':GMAPS_KEY,'X-Goog-FieldMask':'places.displayName,places.formattedAddress,places.location,places.googleMapsUri'},body:JSON.stringify(body)})
+   .then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){listar(j.places,pos)})
+   .catch(function(){osMsg.textContent='Não consegui buscar agora. Abri o Google Maps para você.';window.open(mapsLink(q),'_blank','noopener')});
+}
+$('osNear').onclick=function(){
+  if(!navigator.geolocation){buscar('gráfica perto de mim');return}
+  osMsg.textContent='Pedindo sua localização...';
+  navigator.geolocation.getCurrentPosition(function(g){buscar('gráfica',{lat:g.coords.latitude,lng:g.coords.longitude})},function(){osMsg.textContent='Sem localização. Digite sua cidade ou bairro abaixo.';if(!GMAPS_KEY)buscar('gráfica perto de mim')},{timeout:10000,maximumAge:300000});
+};
+function porLugar(){var v=$('osPlace').value.trim();if(!v){$('osPlace').focus();return}buscar('gráfica em '+v)}
+$('osGo').onclick=porLugar;$('osPlace').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();porLugar()}});
 render();
 </script>
 </body>
